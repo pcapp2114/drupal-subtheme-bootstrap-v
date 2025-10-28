@@ -1,0 +1,25 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block paragraph %}
+  <div{{ attributes.addClass(classes) }}>
+
+    {% block content %}
+    <div class="news-carousel-paragraph">
+        <div class="banner-inner">
+         {{ content }}
+          <div class="news-carousel-paragraph-footer">
+            {# Link to News list page #}
+            <a href="/news-listings" title="View a list of all news" aria-label="View a list of all news" class="card-button" role="button">More News</a>
+          </div>
+        </div>
+
+      </div>
+
+    {% endblock %}
+  </div>
+{% endblock paragraph %}

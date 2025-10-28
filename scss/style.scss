@@ -1,0 +1,3313 @@
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --lightest-green: #d9e5b6;
+  --light-green: #bbd18d;
+  --green: #7EA037;
+  --dark-green: #008180;
+  --light-blue: #bcdbf3;
+  --blue: #007DB3;
+  --dark-blue: #065a7e;
+  --darkest-blue: #043c54;
+  --light-grey: #E7E7E8;
+  --medium-grey: #d0d0d0;
+  --dark-grey: #7D7E80;
+  --darkest-grey: #414042;
+  --teal: #009B9E;
+  --light-teal: #d1eced;
+  --purple: #A54A8C;
+  --dark-purple: #9E4A85;
+  --red: #E22518;
+  --gold: #CD8304;
+}
+
+// override node.css
+.node__content {
+  font-size: unset;
+}
+
+// Reboot override
+
+// Base styles
+html {
+  line-height: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  color: black;
+  background-color: white;
+  font-family: "Roboto Condensed", Verdana, sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  font-size: 1em;
+  line-height: normal;
+}
+
+// Fix white space overflow on small device
+html, body {
+  overflow-x: hidden;
+}
+
+p {
+  font-family: "Roboto Condensed", Verdana, sans-serif;
+  line-height: 1.4em;
+  font-size: 1em;
+  margin-bottom: .5em;
+  margin-top: .5em;
+}
+
+// make all links underlined
+a {
+  color: #0681ab;
+  text-decoration: underline;
+  background-color: transparent;
+}
+
+// contextual links color override
+.contextual-region .contextual .contextual-links a {
+  color: #333!important;
+}
+
+// force pre tag to wrap, good for mobile display
+pre {
+  white-space: pre-wrap;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Raleway ExtraBold", Verdana, sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.5em;
+  margin-bottom: .5rem;
+  display: block;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark-green)!important;
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--green);
+}
+h3 {
+  font-size: 1.17rem;
+  font-weight: 700;
+  color: var(--darkest-grey);
+}
+h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--darkest-grey);
+}
+h5 {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--darkest-grey);
+}
+
+strong {
+  font-weight: bold;
+}
+
+em {
+  font-style: italic;
+}
+
+// Fonts
+// weight 400 = normal
+// weight 700 = bold
+// font-style: can be normal or italic
+//ttf use format = truetype
+@font-face {
+  font-family: "Roboto Condensed";
+  font-style: normal;
+  font-weight: 400;
+  src:
+  url("../assets/fonts/roboto/RobotoCondensed-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto Condensed Italic";
+  font-style: italic;
+  font-weight: 400;
+  src:
+    url("../assets/fonts/roboto/RobotoCondensed-Italic-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Raleway ExtraBold";
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../assets/fonts/raleway/Raleway-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Raleway italic ExtraBold";
+  font-style: italic;
+  font-weight: 800;
+  src:
+    url("../assets/fonts/raleway/Raleway-Italic-VariableFont_wght.ttf") format("truetype");
+}
+
+// FontAwesome
+@font-face {
+  font-family: 'FontAwesome';
+  src: url("../../../../libraries/fontawesome/webfonts/fa-regular-400.eot");
+  src: url("../../../../libraries/fontawesome/webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"), url("../../../../libraries/fontawesome/webfonts/fa-regular-400.woff2") format("woff2"),
+  url("../../../../libraries/fontawesome/webfonts/fa-regular-400.woff") format("woff"),
+  url("../../../../libraries/fontawesome/webfonts/fa-regular-400.ttf") format("truetype"), url("../../../../libraries/fontawesome/webfonts/fa-regular-400.svg#fontawesome") format("svg");
+}
+
+// Main content - add padding below the content
+.main-content {
+  padding-bottom: 75px;
+}
+
+//Drupal edit tab toolbar padding
+nav.tabs {
+  //margin-bottom: 1rem;
+  margin-top: 0.3rem;
+}
+
+.path-frontpage {
+  .main-content {
+    padding-bottom: 20px;
+  }
+}
+
+// Wrappers
+.banner-inner,
+.banner-inner-menu {
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: .5rem;
+  padding-left: .5rem;
+  max-width: 75rem;
+}
+
+.banner-main {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.banner-node {
+  //background-color: white;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 75rem;
+}
+
+.banner-local-task {
+  margin-left: auto;
+  margin-right: auto;
+  width: 75rem;
+}
+
+// Government section
+.government-site-outer-wrap {
+ width: 100%;
+}
+.doe-text {
+  font-size: 0.75rem;
+  width: 20%;
+  padding-top: 2px;
+}
+.doe-text a {
+  color: #3e3d3d;
+  text-decoration: none;
+}
+.doe-text img {
+  padding: 2px;
+  width: 20px;
+  height: 20px;
+  margin-bottom: .2rem;
+}
+.government-site {
+  width: 80%;
+}
+.banner-government-site {
+  background-color: var(--light-grey)!important;
+}
+.government-site__banner {
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: .75rem;
+  color: #3e3d3d;
+}
+
+// effects anything smaller than shown below
+// Keeps the drop down content from expanding offscreen
+@media screen and (max-width: 767px) {
+  .government-site__banner {
+    width: auto !important;
+  }
+}
+
+.government-site__banner .btn {
+  font-size: .75rem;
+  padding: 0;
+  margin: 0;
+  color: #3e3d3d;
+}
+.government-site__banner img {
+  width: 1.2rem;
+  margin-right: .4rem;
+  margin-top: .2rem;
+}
+.government-site__content {
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+img.government-site__icon {
+  float: left;
+  margin-right: 15px;
+  width: 3rem;
+}
+.government-site__text p {
+  font-size: .9rem;
+  overflow: hidden;
+}
+.government-site__header {
+  display: flex;
+  flex-wrap: nowrap;
+}
+.toggle-indicator:before {
+  font-family: FontAwesome;
+  content: '\f004';
+}
+.lock-indicator:before {
+  font-family: FontAwesome;
+  content: '\f023';
+}
+a.dropdown-toggle {
+  cursor: pointer;
+}
+a.dropdown-toggle:hover {
+  cursor: pointer;
+}
+
+// Main logo header
+.banner-logo {
+  background-color: var(--white);
+  height: auto;
+  padding: .5rem 0 .5rem 0;
+  margin: 0;
+}
+
+// dark spacer bar under main navigation
+// this is not used
+.dark-spacer {
+  //background-color: #031e26;
+  background-color: #064050;
+  height: .1rem;
+  width: 100%;
+}
+
+// teal bar under main navigation local tasks
+// div is inside twig block local tasks
+.bar-line {
+  background-color: var(--dark-green);
+  height: .4rem;
+  margin: .5rem 0 0 0;
+  //position: absolute;
+  //width: 100%;
+  //top: 0;
+}
+
+// Hide the h1 page title on the homepage
+// We dont want to display the page title. Good for SEO
+.path-frontpage h1 {
+  position: absolute;
+  left: -999em;
+}
+
+// Carousel image test
+.block-field-blocknodehomepagefield-hero-image {
+  height: 300px !important;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+// Carousel image test
+.block-field-blocknodehomepagefield-hero-image img {
+  width: 100%;
+}
+
+// Datatables
+// Override /libraries/scss/_tables.scss
+// Remove vertical scrollbar from datatables
+.custom-datatable-list-documents .table-responsive {
+  overflow-y: hidden!important;
+}
+
+.custom-datatable-list-documents {
+  padding: 0 1rem 0 1rem;
+  border-radius: 0 .3rem 0 .3rem;
+  background-color: #f5f5f5;
+  box-shadow: 2px 2px 4px 1px #d4d2d2;
+}
+
+// table content padding
+.custom-datatable-list-documents .table.dataTable td {
+  padding: .4rem 0 .4rem .5rem!important;
+}
+
+// table striping
+.custom-datatable-list-documents .table.dataTable tr.odd {
+  background-color: #b8e1ec
+}
+
+.custom-datatable-list-documents h3 {
+  text-transform: uppercase;
+  color: black;
+  font-size: 1rem;
+  margin: 0 0 .8rem 0;
+}
+
+.custom-datatable-list-documents table tr th {
+  background-color: #0681ab
+}
+
+.custom-datatable-list-documents {
+  margin-bottom: 2rem;
+}
+
+// Subscriptions or subscribe block
+.block-message-subscribe-ui {
+  background-color: var(--light-grey);
+  padding: 1rem;
+  margin: 1rem 0 2rem 0;
+  border-radius: .1rem;
+  border: 1px solid #868383;
+  box-shadow: 1px 1px 4px #89898d;
+  width: 100%;
+}
+
+.block-message-subscribe-ui .content #message-subscribe-ui-block:before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f044";
+  color: var(--blue);
+  padding-right: .5rem;
+  display: inline;
+  font-size: 1.5rem;
+  position: relative;
+  top: 0;
+}
+
+// Breadcrumb
+.breadcrumb {
+  padding: 0;
+  margin: 0 0 .5rem 0;
+}
+// Override Breadcrumb css left padding
+.breadcrumb-item+.breadcrumb-item {
+  padding-left: 0!important;
+}
+
+.main-logo-header img {
+  height: 39px;
+  width: 250px;
+  margin: .5rem 0 .5rem 0;
+}
+
+// Menu header
+.banner-menu {
+  //margin-bottom: 3px;
+  height: 2rem;
+  background-color: var(--white)!important;
+
+  //padding-left: .5rem;
+  padding-right: .5rem;
+}
+
+.footer-hc-banner-wrapper {
+  background-image: url("../assets/images/hcnet-footer-graphic-new-1.jpg");
+  background-position: left;
+  background-repeat: repeat-x;
+}
+
+.footer-hc-banner-wrapper {
+  display: block;
+  height: 76px;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+// Footer region
+.banner-footer {
+  position: relative;
+  background-color: var(--darkest-grey);
+  display: table;
+  width: 100%;
+  padding: 2.5rem 0 4rem 0;
+}
+
+.banner-footer-hidden-bar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 1.5rem;
+  background-color: var(--teal)!important;
+}
+
+.banner-footer p {
+  color: white;
+}
+
+.footer-doe-image img {
+  height: 70px;
+  width: 70px;
+}
+
+.energy-footer-address {
+  text-align: center;
+}
+
+.footer-menu {
+  //text-align: center;
+  //justify-content: center;
+}
+
+.footer-menu-title {
+  color: white;
+  font-weight: bold;
+  font-size: .9rem;
+  text-transform: uppercase;
+  padding-bottom: .7rem;
+  display: inline-block;
+}
+
+.footer-menu ul {
+  color: white;
+  display: block;
+  overflow: auto;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-menu ul li {
+  font-size: .9rem;
+}
+
+
+.banner-footer {
+  .block-menu .nav-link {
+    color: var(--white)!important;
+    //text-decoration: none;
+  }
+}
+
+.footer-menu ul li a,
+.footer-menu ul li a:focus,
+.footer-menu ul li a:active,
+.footer-menu ul li a:visited {
+  padding: 0 0 .5rem 0;
+  margin: 0 0 0 0;
+  color: var(--white)!important;
+}
+
+.footer-menu ul li a:hover {
+  color: #eae9e9;
+  text-decoration: underline;
+  background-color: unset;
+}
+
+// Add padding bottom to menu for smaller than shown below
+@media screen and (max-width: 968px) {
+  .banner-footer [class*='col-'] {
+    padding-bottom: 25px;
+  }
+}
+
+// effects anything smaller than shown below
+// Center footer menus in mobile display
+@media screen and (max-width: 570px) {
+  .footer-menu{
+    text-align: center;
+  }
+}
+
+// A conflict of the "placeholder" class between the kernel and bootstrap
+// @see https://www.drupal.org/project/bootstrap_barrio/issues/3228330
+.placeholder {
+  vertical-align: unset !important;
+  cursor: unset !important;
+  background-color: unset !important;
+  opacity: unset !important;
+}
+
+// Layout builder padding issue
+// https://www.drupal.org/project/drupal/issues/3061987
+
+.layout__region {
+  box-sizing: border-box;
+  margin: 5px 0;
+}
+
+.layout__region--top {
+  margin-top: 0;
+}
+
+.layout__region--bottom {
+  margin-bottom: 0;
+}
+
+[class*="layout__region--first"] {
+  padding-right: 5px;
+}
+
+[dir="rtl"] [class*="layout__region--first"] {
+  padding-right: 0;
+  padding-left: 5px;
+}
+
+[class*="layout__region--second"] {
+  padding-left: 5px;
+}
+
+[dir="rtl"] [class*="layout__region--second"] {
+  padding-right: 5px;
+  padding-left: 0;
+}
+
+[class*="layout__region--third"] {
+  padding-left: 5px;
+}
+
+[dir="rtl"] [class*="layout__region--third"] {
+  padding-right: 5px;
+  padding-left: 0;
+}
+
+[class*="layout__region--fourth"] {
+  padding-left: 5px;
+}
+
+[dir="rtl"] [class*="layout__region--fourth"] {
+  padding-right: 5px;
+  padding-left: 0;
+}
+
+@media screen and (max-width: 40em) {
+  .layout__region {
+    padding: 0;
+  }
+}
+
+// Layout builder multi-column breaking issue
+// https://www.drupal.org/project/drupal/issues/3028979
+// This is no longer needed in Drupal 10
+//.layout--twocol-section > .layout__region {
+//  flex: 0 1 100%; overflow: hidden;
+//}
+//.layout--threecol-section > .layout__region {
+//  flex: 0 1 100%; overflow: hidden;
+//}
+
+//Layout builder - add missing css styles
+// Add buttons styles to buttons
+#drupal-off-canvas .button--primary:hover,
+#drupal-off-canvas .button--primary:focus,
+#drupal-off-canvas .button--primary:active {
+  outline: none;
+  background: #236aaf;
+}
+
+#drupal-off-canvas .button:hover,
+#drupal-off-canvas .button:focus,
+#drupal-off-canvas .button:active {
+  z-index: 10;
+  text-decoration: none;
+  color: #fff;
+  border: 0;
+  outline: none;
+}
+#drupal-off-canvas .button--primary {
+  margin-top: 15px;
+  color: #fff;
+  border: 0;
+  background: #277abd;
+}
+#drupal-off-canvas .button {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: auto;
+  padding: 4px 20px;
+  cursor: pointer;
+  transition: background 0.5s ease;
+  text-align: center;
+  color: #f5f5f5;
+  border: 0;
+  border-radius: 20em;
+  background: #777;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+// Make text input area white
+#drupal-off-canvas textarea,
+#drupal-off-canvas select,
+#drupal-off-canvas input[type="date"],
+#drupal-off-canvas input[type="datetime"]
+#drupal-off-canvas input[type="datetime-local"],
+#drupal-off-canvas input[type="email"],
+#drupal-off-canvas input[type="month"],
+#drupal-off-canvas input[type="number"],
+#drupal-off-canvas input[type="password"]
+#drupal-off-canvas input[type="search"],
+#drupal-off-canvas input[type="tel"],
+#drupal-off-canvas input[type="text"],
+#drupal-off-canvas input[type="time"],
+#drupal-off-canvas input[type="url"],
+#drupal-off-canvas input[type="week"] {
+  background-color: white;
+  color: black;
+  padding: .5rem;
+}
+
+// ckeditor overrides
+// ckeditor fix known media insert alignment issue
+// https://www.drupal.org/project/drupal/issues/3126783
+.align-center {
+  display: table;
+  margin-right: auto;
+  margin-left: auto;
+}
+// This is the original fix, but using the above is better
+//.field--name-body .align-center {
+//  display: table;
+//  margin-right: auto;
+//  margin-left: auto;
+//}
+
+// Force responsive images for upload fields
+// No longer needed
+// instead allow boostrap barrio to add responsive image style
+//.field--type-image img {
+//  max-width: 100% !important;
+//  width: 100% !important;
+//  height: auto !important;
+//}
+
+// Force responsive images for Ckeditor
+// No longer needed
+// instead allow boostrap barrio to add responsive image style
+//.field--name-body img {
+//  max-width: 100%!important;
+//  width: 100%!important;
+//  height: auto!important;
+//}
+
+// ckeditor fix issue - Image with setting float:left, covering numbers/bullets in list
+//https://stackoverflow.com/questions/710158/why-do-my-list-item-bullets-overlap-floating-elements
+// scope this to effect only custom text in Ckeditor, custom blocks, paragraphs
+.text-formatted {
+  dl, ol, ul {
+    overflow: hidden!important;
+  }
+}
+
+// Add field.css fix to custom blocks because it only targets ckeditor
+// effects anything larger than shown below
+//@media (min-width: 560px) {
+//  .block .field--type-image {
+//    float: left;
+//    margin: 0 1em 0 0!important;
+//  }
+//}
+
+// Override field.css , this adds empty padding around event image
+.events-card__image {
+  .field--type-image {
+    float: left;
+    margin: 0!important;
+  }
+}
+
+
+// ESCWEB-6778 remove right-margin to ckeditor images
+// when images are aligned center
+.align-center .field--type-image  {
+  margin: 0 0 0 0 !important;
+}
+
+// ckeditor fix inserted media padding when aligned right
+.field--name-body .align-right .field__item img {
+  padding: 0 0 0 .5rem!important;
+}
+
+// ckeditor fix inserted image padding when aligned left
+.field--name-body img.align-left {
+  padding: 0 .5rem 0 0!important;
+}
+
+// override image align none - /css/components/field.css
+// effects anything larger than shown below
+@media (min-width: 560px)  {
+  .node .field--type-image {
+    float: unset !important;
+  }
+}
+
+// Ckeditor override - remove table background color
+.field--name-body table tr {
+  background: transparent!important;
+}
+
+// ckeditor html ul li list styles
+.paragraph--type--simple-text-box,
+.text-formatted,
+.field--name-field-body,
+.field--type-text-with-summary {
+  ul li {
+    padding: 0.35em 0;
+  }
+  ol li {
+    padding: 0.35em 0;
+  }
+}
+
+// document download media upload field list spacing
+.field--name-field-media-file {
+  .field__item {
+    padding: 0.35em 0;
+  }
+}
+
+
+// Override bootstrap table.css font size, it is too small 13px
+table {
+  //font-size: 0.857em;
+  font-size: unset!important;
+}
+// Override bootstrap views table font size, make it 13px
+.views-view-table {
+  //font-size: 0.857em!important;
+}
+
+// table header colors
+.table tr th {
+  //background-color: var(--dark-blue);
+  background-color: var(--darkest-grey);
+}
+
+// Ckeditor html table global style
+
+.field--name-body table {
+
+  tbody tr:nth-child(odd) {
+    //background-color: pink!important;
+  }
+  // override hardcoded font size from drupal 7
+  font-size: 16px!important;
+  font-family: "Roboto Condensed", Verdana, sans-serif;
+  // override hardcoded strong font from drupal 7
+  // this override may be a problem
+  strong{
+    font-weight:normal;
+  }
+  tr:nth-child(even) {
+    background-color: var(--light-grey)!important;
+  }
+  tr:nth-child(odd) {
+    background-color: var(--white)!important;
+  }
+}
+
+// Ckeditor force tables to fit to 100%
+.field--name-body table {
+  width: 100%!important;
+}
+
+// Ckeditor ul list
+.field--name-body ul li {
+  line-height: 1.5rem;
+
+}
+
+// Ckeditor hero image size was too tall
+.field--name-field-hero-image img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  object-position: 50% 50%;
+  margin: 0;
+}
+
+
+
+// Ckeditor blockquote
+blockquote {
+  border-top: 4px solid var(--dark-green)!important;
+  border-bottom: 6px solid var(--dark-green)!important;
+  text-align: center;
+  font-style: italic;
+  margin: 1.5em 10px;
+  padding: 1rem 0 1rem 0;
+  quotes: "\201C""\201D""\2018""\2019";
+}
+blockquote:before {
+  content: open-quote;
+  font-size: 2em;
+  line-height: 0.1em;
+  margin-right: 0.25em;
+  vertical-align: -0.4em;
+}
+blockquote:after {
+  content: close-quote;
+  font-size: 2em;
+  line-height: 0.1em;
+  margin-right: 0.25em;
+  vertical-align: -0.4em;
+}
+
+blockquote p {
+  display: inline;
+}
+
+// ckeditor accordion module overrides
+// accordion active background
+.ckeditor-accordion-container > dl dt.active > a {
+  background-color: var(--darkest-grey)!important;
+  color: var(--white)!important;
+}
+// accordion not active background
+.ckeditor-accordion-container > dl dt > a {
+  background-color: var(--white)!important;
+  color: var(--black)!important;
+}
+
+// accordion arrows active
+.ckeditor-accordion-container > dl dt.active > a > .ckeditor-accordion-toggle:before {
+    background: var(--white)!important;
+}
+.ckeditor-accordion-container > dl dt.active > a > .ckeditor-accordion-toggle:after {
+  background: var(--white)!important;
+}
+// accordion arrows not active
+.ckeditor-accordion-container > dl dt > a > .ckeditor-accordion-toggle:before {
+  background: var(--black)!important;
+}
+.ckeditor-accordion-container > dl dt > a > .ckeditor-accordion-toggle:after {
+  background: var(--black)!important;
+}
+// accordion borders
+.ckeditor-accordion-container > dl {
+  position: relative;
+  border: 1px solid var(--darkest-grey)!important;
+}
+.ckeditor-accordion-container > dl dt > a,
+.ckeditor-accordion-container > dl dt > a:not(.button) {
+  border-bottom: 1px solid var(--darkest-grey)!important;
+}
+
+
+
+// Main navigation
+.main-navigation-desktop {
+  padding: 0;
+  margin: 0;
+}
+
+.main-navigation-mobile {
+  //background: #07789e;
+  background: #031e26;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+// Superfish
+// Superfish desktop menu use class .sf-horizontal
+// Superfish mobile menu use class use .sf-accordion
+
+// Remove main menu carat sub menu arrow
+// Instead do this is superfish block configuration
+.ossweb .sf-menu.sf-horizontal .sf-sub-indicator {
+  //display: none;
+}
+
+// Remove underline from links in main menu
+// 1st level background, use white or none
+.ossweb .sf-menu.sf-horizontal li {
+  background: none;
+}
+
+// 2nd level background, use dark gray
+.ossweb .sf-menu.sf-horizontal li li{
+  background: var(--darkest-grey)!important;
+}
+
+// superfish padding 1st level
+.ossweb .sf-menu.sf-horizontal .sf-with-ul {
+  padding-right: 2em;
+}
+.ossweb .sf-menu.sf-horizontal a,
+.ossweb .sf-menu.sf-horizontal span.nolink {
+  display: block;
+  padding: 1em 1em 1em 1em;
+  position: relative;
+}
+
+// superfish padding 2nd level
+.ossweb .sf-menu.sf-horizontal a.sf-depth-2 {
+  margin: 0;
+  padding: .3em .5em .3em .5em!important;
+}
+
+// superfish 1st level link color
+.ossweb .sf-menu.sf-horizontal a.sf-depth-1,
+.ossweb .sf-menu.sf-horizontal span.nolink {
+  color: var(--black)!important;
+  text-decoration: none;
+  font-weight: 700;
+  //letter-spacing: .05em;
+}
+
+
+
+// superfish 2nd level link color
+.ossweb .sf-menu.sf-horizontal a.sf-depth-2 {
+  color: var(--white)!important;
+  text-decoration: none;
+  line-height: 1.1em;
+  font-weight: normal;
+}
+
+.ossweb .sf-menu.sf-horizontal a.sf-depth-2:hover {
+  color: var(--white)!important;
+  text-decoration: underline;
+}
+
+// Superfish mobile menu use class >
+// .ossweb .sf-menu.sf-accordion
+.ossweb .sf-menu.sf-accordion {
+
+}
+// all menu links color
+.ossweb .sf-menu.sf-accordion a,
+.ossweb .sf-menu.sf-accordion a:focus,
+.ossweb .sf-menu.sf-horizontal span.nolink {
+  color: var(--white)!important;
+  text-decoration: none;
+}
+// all menu links hover color
+.ossweb .sf-menu.sf-accordion a:hover {
+  color: var(--light-teal)!important;
+  text-decoration: none;
+}
+//background colors
+// 1nd level background, use dark gray
+.ossweb .sf-menu.sf-accordion li{
+  background: var(--darkest-grey)!important;
+}
+// 2nd level background, use dark gray
+.ossweb .sf-menu.sf-accordion li li{
+  background: var(--black)!important;
+}
+
+// Hamburger icon
+.ossweb .sf-accordion-toggle {
+  padding-top: 1rem;
+  padding-bottom: .3rem;
+}
+//sub menu position
+ul.sf-menu.sf-accordion.sf-expanded,
+ul.sf-menu.sf-accordion li.sf-expanded > ul {
+  top: 3px !important;
+}
+
+// Hamburger icon override
+// Hamburger position
+.ossweb .sf-accordion-toggle a {
+  //background-color: #1d2c59;
+  border: unset;
+  padding: 0 3em 0 0 !important;
+  position: relative;
+}
+
+.ossweb .sf-accordion-toggle a {
+  font-size: 1rem;
+  text-decoration: none;
+  color: var(--black) !important;
+  text-decoration: none;
+  font-weight: 700;
+}
+// Hamburger icon
+.ossweb .sf-accordion-toggle > a::after {
+  content: "≡";
+  font-size: 2em;
+  position: absolute;
+  right: 0.7em;
+  top: 50%;
+  transform: translateY(-50%);
+  speak: none;
+}
+
+// Remove underline from links in main menu
+// 1st level background, use white or none
+.ossweb .sf-menu.sf-accordion li {
+  background: none;
+}
+
+// Secondary menu in top header
+.secondary-menu {
+  margin: 0 0 0 0;
+  height: 1rem;
+  padding: .2rem 0 0 0;
+}
+
+//effects anything smaller than shown below
+@media screen and (max-width: 768px) {
+  .secondary-menu {
+    margin: .3rem 1.5rem .1rem 0;
+    height: 1.2rem;
+    padding: 0 0 .3rem 0;
+  }
+}
+
+.secondary-menu ul{
+  margin: 0;
+  padding: 0;
+}
+
+.secondary-menu ul li{
+  margin: 0;
+  padding: 0 0 0 .5rem;
+}
+
+.secondary-menu .nav-link {
+  font-size: .9em;
+  padding: 0 0 0 10px;
+  margin: 0;
+  //text-transform: uppercase;
+}
+
+// effects anything smaller than shown below
+@media screen and (max-width: 768px) {
+  .secondary-menu .nav-link {
+    padding: 0;
+    margin: .2rem 0 0 0;
+  }
+}
+
+.secondary-menu .nav-link,
+.secondary-menu .nav-link:focus,
+.secondary-menu .nav-link:active,
+.secondary-menu .nav-link:visited {
+  color: var(--black)!important;
+}
+
+.secondary-menu .nav-item a:hover {
+  text-decoration: underline;
+}
+
+// User login page
+.user-login-warning,
+.user-login-access {
+  display: inline;
+  font-family: Baskerville, "Baskerville Old Face", "Goudy Old Style", Garamond, "Times New Roman", serif;
+  font-weight: bold;
+  color: black;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.user-login-warning::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f071";
+  color: red;
+  padding-right: .2rem;
+}
+
+.user-login-access::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f29a";
+  color: green;
+  padding-right: .2rem;
+}
+
+// User login page
+// Hide miniOrange module login link text
+// Log in using Identity Provider
+// Use custom login text with image instead
+#user-login-form > div.drupal-login > a {
+  display: none;
+}
+.smart-card-image-wrapper a {
+  color: white;
+}
+.smart-card-btn {
+  padding: 0.375rem 0.75rem;
+  background-color: var(--teal)!important;
+  border-color: black;
+}
+.drupal-login {
+  padding: 1rem .5rem .5rem .5rem;
+  //margin-top: 2rem;
+  //background-color: #ebf2fa;
+  background-color: var(--light-grey)!important;
+  border:1px solid #0b3793;
+  border-radius: 1rem;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.smart-card-image-wrapper {
+  padding: .5rem 1rem .5rem 1rem;
+  margin: 1rem 0 1rem 0;
+  //background-color: #edf8ed;
+  background-color: var(--light-blue)!important;
+  border:1px solid green;
+  border-radius: 1rem;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.smart-card-image-wrapper img {
+  padding: 0 0 .5rem 0;
+}
+
+//paragraph rotator feature
+.carousel {
+  position: relative;
+  height: 390px;
+  display: block;
+}
+
+// fix extra padding to the right of the image
+// Override field.css
+// effects anything larger than shown below
+.carousel {
+  @media (min-width: 560px) {
+    .field--type-image {
+      margin: 0 0 0 0!important;
+    }
+  }
+}
+
+
+//paragraph rotator feature image height
+.paragraph-rotator-feature {
+  .carousel img {
+    height: 390px;
+    width: 100% !important;
+    object-fit: cover;
+  }
+  .card-button {
+  }
+}
+
+
+.carousel-caption {
+  right: 8%;
+  left: 8%;
+  bottom: 2rem;
+}
+
+.carousel-caption {
+  .title {
+    //width: 80%;
+    word-break: break-all;
+    //font-size: 2rem;
+    //font-weight: bold;
+    color: var(--black)!important;
+    line-height: 1.5rem;
+    margin: 0 0 .5rem 0;
+    padding: 0;
+  }
+  .title a {
+    color: var(--black)!important;
+    text-decoration: none!important;
+  }
+  .body {
+    margin-bottom: 1.5rem;
+    padding-top: .5rem;
+    word-break: break-all;
+    font-size: 1.5rem;
+    //font-weight: bold;
+    line-height: 1.5rem;
+    color: var(--black)!important;
+  }
+
+}
+
+//effects anything smaller than shown below
+@media screen and (max-width: 927px) {
+  .carousel-caption {
+    .title {
+      //font-size: 1.1rem;
+      //font-weight: bold;
+      color: var(--black)!important;
+      line-height: 0;
+      margin: 0 0 .5rem 0;
+      padding: 0;
+    }
+    .body {
+      font-size: 1.2rem;
+      color: var(--black)!important;
+    }
+  }
+}
+
+
+.carousel-indicators [data-bs-target] {
+  height: 5px;
+  background-color: var(--black)!important;
+}
+
+.carousel-indicators {
+  bottom: -1.2rem;
+}
+
+
+.carousel-shade-overlay {
+  position: absolute;
+  bottom: 1rem;
+  padding-top: 1.25rem;
+  padding-bottom: 0;
+  border-bottom: 180px solid rgba(255, 255, 255, 0.69);
+  //border-left: 80px solid transparent;
+  border-right: 220px solid transparent;
+  width: 100%;
+  height: 160px;
+}
+
+//paragraph rotator teal base bar
+.paragraph-rotator-base {
+  width: 100%;
+  height: 1.5rem;
+  background-color: var(--dark-green)!important;
+}
+
+//paragraph Popular content - 3 columns
+.paragraph--type--popular-content-3-columns-with-i {
+  background-color: var(--light-teal);
+}
+
+.paragraph--type--popular-content-3-columns-with-i {
+  .banner-node {
+    max-width: 75rem;
+  }
+}
+
+.popular-content-3-card {
+  .field--type-image img {
+    margin: 0!important;
+  }
+  img {
+    width: 100%;
+    height: 150px;
+    width: 100% !important;
+    object-fit: cover;
+    border-radius: 0 0 1rem 1rem;
+  }
+  .field--type-image {
+    margin: 0!important;
+  }
+}
+
+
+.popular-content-3-card {
+  padding: 1.5rem 0 2rem 0;
+
+  .card-footer {
+    padding: unset!important;
+    background-color: unset!important;
+    border-top: none!important;
+
+  }
+
+  .block .field--type-image {
+    margin: 0!important;
+  }
+
+  .title-header {
+    text-align: center;
+    color: var(--dark-green);
+    margin-bottom: 1rem;
+  }
+}
+
+
+.popular-content-3-card .card {
+  text-align: center;
+  border: unset!important;
+  border-radius: 1rem;
+  width: 96%;
+  margin: 0 auto;
+  .title {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.5rem .5rem 0 .5rem;
+  }
+  .title a{
+    color: var(--dark-green);
+    text-decoration: unset;
+  }
+  .card-body {
+    padding: 0 .5rem 0 .5rem;
+  }
+  .card-body p{
+    margin-top: .1rem!important;
+  }
+
+}
+
+//paragraph Popular content - 4 columns icons
+.paragraph--type--popular-content-4-columns-with-i {
+  background-color: var(--dark-green);
+}
+
+.popular-content-4-card-icons {
+  .banner-node {
+    max-width: 55rem;
+  }
+}
+
+.popular-content-4-card-icons {
+  padding: 1.5rem 0 1rem 0;
+
+  .image {
+
+  }
+  img {
+    width: 100px;
+    height: 100px;
+  }
+  .body {
+    color: var(--white);
+    a {
+      color: var(--white);
+      text-decoration: none;
+
+    }
+  }
+  .title-header {
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 1rem;
+  }
+}
+.popular-content-4-card-icons .card {
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+  border: unset!important;
+  background-color: unset!important;
+  .field--type-image img, .field--name-field-user-picture img {
+    margin: 0!important;
+  }
+
+}
+
+//paragraph Popular content - 4 columns icons tall
+// Hide link text - workaround, you must leave
+// link text enabled or linkit replicates the links
+//https://www.drupal.org/project/linkit/issues/3443812
+
+.popular-content-3-card-icons-tall {
+  padding: 1rem 0 1.5rem 0;
+  .image {
+
+  }
+  img {
+    width: 100px;
+    height: 100px;
+  }
+  .card-body {
+    padding: 0 1.5rem 0 1.5rem;
+  }
+  .card-title {
+    color: var(--black);
+    font-weight: bold;
+    //padding: 0 .5rem 0 .5rem;
+  }
+  .card-title a {
+    color: var(--black);
+    text-decoration: none;
+  }
+  .card-text {
+    color: var(--black);
+    //padding: 0 .5rem 0 .5rem;
+  }
+  .title-header {
+    text-align: center;
+    color: var(--green);
+  }
+  .image {
+    .field--type-image {
+      margin: 0;
+    }
+
+  }
+}
+.popular-content-3-card-icons-tall .card {
+  width: 95%;
+  margin: 0 auto;
+  padding: 1.2rem 0 .5rem 0;
+  text-align: center;
+  //border: unset!important;
+  background-color: unset!important;
+  border-radius: 2rem;
+  border:10px solid var(--light-green);
+}
+
+//Resources paragraph square-overlay css
+.popular-content-3-card-icons-tall .card {
+  .square-overlay-1 {
+    height: 10px;
+    width: 10px;
+    background-color: #e15151;
+    background-color: white;
+    position: absolute;
+    top: 2.1rem;
+    right: -10px;
+  }
+  .square-overlay-2 {
+    height: 13px;
+    width: 10px;
+    background-color: #e15151;
+    background-color: white;
+    position: absolute;
+    top: 3.5rem;
+    right: -10px;
+  }
+}
+
+
+//paragraph Popular content - 4 columns icons tall
+.popular-content-4-card-icons-tall {
+  padding: 1rem 0 1.5rem 0;
+  .image {
+
+  }
+  img {
+    width: 100px;
+    height: 100px;
+  }
+  .card-body {
+    padding: 0 1.5rem 0 1.5rem;
+  }
+  .card-title {
+    color: var(--black);
+    font-weight: bold;
+    //padding: 0 .5rem 0 .5rem;
+  }
+  .card-title a {
+    color: var(--black);
+    text-decoration: none;
+  }
+  .card-text {
+    color: var(--black);
+    //padding: 0 .5rem 0 .5rem;
+  }
+  .title-header {
+    text-align: center;
+    color: var(--dark-green);
+  }
+  .image {
+    .field--type-image {
+      margin: 0;
+    }
+
+  }
+}
+.node--type-web-page .popular-content-4-card-icons-tall .title-header {
+  color: var(--green)!important;
+}
+
+.popular-content-4-card-icons-tall .card {
+  width: 95%;
+  margin: 0 auto;
+  padding: 1.2rem 0 .5rem 0;
+  text-align: center;
+  //border: unset!important;
+  background-color: unset!important;
+  border-radius: 2rem;
+  border:10px solid var(--light-green);
+}
+
+//Resources paragraph square-overlay css
+.popular-content-4-card-icons-tall .card {
+  .square-overlay-1 {
+    height: 10px;
+    width: 10px;
+    background-color: #e15151;
+    background-color: white;
+    position: absolute;
+    top: 2.1rem;
+    right: -10px;
+  }
+  .square-overlay-2 {
+    height: 13px;
+    width: 10px;
+    background-color: #e15151;
+    background-color: white;
+    position: absolute;
+    top: 3.5rem;
+    right: -10px;
+  }
+}
+
+// Event content type
+.node--type-event {
+
+}
+
+//paragraph Events landing page 3 cards
+.paragraph--type--events {
+  //background-color: var(--light-grey);
+  //text-align: center;
+}
+
+//paragraph Events landing page 3 cards
+// These are different colors when they are on the landing page
+.node--type-web-page {
+  .events-header {
+    color: var(--green);
+  }
+  .simple-text-box {
+    .title-header {
+      color: var(--green);
+    }
+  }
+}
+
+// make events header match the h2 green
+.paragraph--type--events {
+  background-color: var(--light-grey);
+}
+
+.events-card-paragraph {
+  .field--type-image img,
+  .field--name-field-user-picture img {
+    margin: 0!important;
+  }
+}
+
+.events-header {
+  color: var(--dark-green);
+  text-align: center;
+  padding: 1rem 0 1rem 0;
+}
+
+.events-card__image img {
+  height: 140px !important;
+  width: 100% !important;
+  object-fit: cover;
+}
+
+.events-card {
+  height: 100%;
+  padding: 0;
+  text-align: center;
+  /*effects anything smaller than shown below*/
+  @media screen and (max-width: 568px) {
+    margin-top: 1rem;
+  }
+  .card-title {
+    color: var(--black);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: .5rem 0 0 0;
+  }
+  .card-title a{
+    color: var(--black);
+    text-decoration: none;
+  }
+  .card-body {
+    padding: 0;
+    color: grey;
+  }
+  p.card-text {
+    margin: 0;
+  }
+}
+
+// override bootstrap card css
+.events-card {
+  .card {
+    border: unset!important;
+    border-radius: unset!important;
+  }
+  .card-footer {
+    padding: 0.5rem 1rem;
+    background-color: unset!important;
+    border-top: 1px none!important;
+  }
+}
+
+.events-card {
+  .card-footer-second {
+    height: auto;
+    padding: .5rem;
+    margin: .4rem;
+    background-color: var(--dark-purple);
+    color: var(--white);
+    font-weight: bold;
+    border-top: 1px solid rgba(10, 10, 10, 0.2);
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    a {
+      color: var(--white);
+      text-decoration: none;
+    }
+  }
+}
+
+// Add margin bottom to Event paragraph in mobile
+// effects anything smaller than shown below
+@media screen and (max-width: 580px) {
+  .events-card-paragraph .col-sm-3 {
+    margin-bottom: 1rem;
+  }
+}
+
+.events-footer {
+  margin: 1.5rem 0 1rem 0;
+  padding: .1rem 0 1rem 0;
+  text-align: center;
+  align-items: center;
+  .card-button:first-child {
+    margin-right: 1rem;
+  }
+}
+
+
+.events-footer .btn-primary {
+  background-color: var(--dark-grey);
+  border-color: unset!important;
+  color: var(--white);
+}
+
+.bg-grey .events-footer .btn-primary {
+  background-color: var(--dark-grey);
+  border-color: unset!important;
+  color: var(--white);
+}
+
+// Full calendar page display and view rewrite
+// Hide the time displayed at the top, make font smaller
+.fc-content {
+  font-size: 1.1em;
+  .fc-time {
+    display: none;
+  }
+}
+// Override calandar css, remove break words
+.fc-day-grid-event .fc-content {
+  white-space: unset!important;
+  //overflow: hidden;
+}
+// Override calandar css button collors
+.fc-button-primary {
+  color: #fff;
+  background-color: var(--dark-grey);
+  border-color: unset!important;
+}
+// Override calandar css title color
+.fc-toolbar h2 {
+  color: var(--dark-grey);
+  //font-size: 1.75em;
+  //margin: 0;
+}
+
+// Event listing view page
+.event-listing-page {
+  .row>* {
+    margin-bottom: 2.5rem;
+  }
+  .views-field-field-event-date {
+    color: var(--dark-grey);
+  }
+}
+
+//paragraph News not used
+.paragraph--type--news {
+  .banner-inner {
+    max-width: 65rem;
+  }
+}
+
+.news-card-paragraph {
+  .news-footer {
+    padding: .1rem 0 1rem 0;
+    text-align: center;
+    align-items: center;
+    .btn-primary {
+      background-color: var(--dark-grey);
+      border-color: unset!important;
+      color: white;
+    }
+    .btn {
+      border: unset!important;
+    }
+  }
+}
+.news-header {
+  color: var(--dark-green);
+  text-align: center;
+  padding-top: 1rem;
+}
+.news-card {
+  .card{
+    border: unset!important;
+  }
+  .card-title{
+    color: var(--black);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .card-title a{
+    color: var(--black);
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+}
+
+//paragraph Call to action style 1
+.paragraph--type--call-to-action-style-1 {
+  background-color: var(--light-grey);
+
+}
+
+.call-to-action-style-1 {
+  .field--type-image img {
+    margin: 0!important;
+  }
+  img {
+
+  }
+  .field--type-image {
+    margin: 0!important;
+  }
+}
+
+.call-to-action-style-1 {
+  .image {
+    text-align: right;
+  }
+}
+
+//effects anything smaller than shown below
+@media screen and (max-width: 668px) {
+  .call-to-action-style-1 {
+    .image {
+      text-align: center;
+    }
+  }
+}
+
+
+.call-to-action-style-1 {
+  padding: 1rem 0 2rem 0;
+  .title-header {
+    text-align: center;
+    color: var(--dark-green);
+  }
+}
+
+
+
+.call-to-action-style-1 .card {
+  text-align: center;
+  border: unset!important;
+  background-color: unset!important;
+  width: 90%;
+  margin: 0 auto;
+  .title {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  .title a{
+    color: var(--dark-green);
+    text-decoration: unset;
+  }
+  .card-body {
+    padding: 0 .5rem 0 .5rem;
+  }
+  .card-body p{
+    margin-top: .1rem!important;
+  }
+
+}
+
+//paragraph Call to action style 2
+.paragraph--type--call-to-action-style-2 {
+  background-color: var(--white);
+  //height: 250px;
+}
+
+//effects anything smaller than shown below
+@media screen and (max-width: 668px) {
+  .call-to-action-style-2 {
+    .card-body {
+      width: 100%!important;
+    }
+  }
+}
+
+// global button in cards
+a.card-button {
+  color: var(--white) !important;
+  text-decoration: none !important;
+  font-weight: bold;
+}
+
+.card-button {
+  display: inline;
+  background-color: var(--dark-purple) !important;
+  border: 2px solid var(--black) !important;
+  padding: 0.4rem 1.2rem;
+  font-size: 1.2rem;
+  border-radius: 1.5rem;
+}
+
+
+//effects anything larger than shown below
+@media screen and (min-width: 668px) {
+  .call-to-action-style-2 {
+    .card-body {
+      padding: 1rem 0 0 1.5rem;
+    }
+  }
+}
+
+.call-to-action-style-2 {
+  //height: 250px;
+  padding: 0;
+}
+
+.call-to-action-style-2 {
+  .field--type-image img {
+    margin: 0!important;
+  }
+  img {
+    height: 290px;
+    width: 100%;
+    object-fit: cover;
+  }
+  .field--type-image {
+    margin: 0!important;
+  }
+}
+
+.call-to-action-style-2 {
+  .image {
+    text-align: left;
+  }
+}
+
+.call-to-action-style-2 .card {
+  border: unset!important;
+  background-color: unset!important;
+  width: 100%;
+  margin: 0 auto;
+  .card-title {
+    //text-align: left;
+    font-size: 1.5rem;
+    font-weight: bold;
+    //text-align: center;
+    color: var(--dark-green);
+  }
+  .card-title a{
+    color: var(--dark-green);
+    text-decoration: unset;
+  }
+  .card-body {
+    width: 80%;
+
+  }
+  .card-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+  }
+}
+
+//paragraph Simple text box
+.paragraph--type--simple-text-box {
+  background-color: var(--white);
+
+}
+
+.simple-text-box {
+  padding: 1rem 0 2rem 0;
+  .title-header {
+    color: var(--dark-green);
+    text-align: center;
+    padding-top: 1rem;
+  }
+
+}
+
+
+// override drupal sidebar.css
+.sidebar .block {
+  background-color: unset;
+  border-color: unset;
+}
+
+.sidebar .block {
+  border-style: unset;
+  border-width: unset;
+  padding: 0;
+  margin: 0;
+}
+// left sidebar color
+.sidebar_first {
+  background-color: var(--light-grey)!important;
+}
+
+//Menu block left sidebar
+.sidebar-menu-block {
+  .is-active {
+    border-left: 3px solid var(--teal)!important;
+  }
+}
+//main menu width for 3 col
+.sidebar-menu-block ul.sf-menu.sf-vertical {
+  width: 100%;
+}
+//sub menu right alignment for 3 col left sidebar
+ul.sf-menu.sf-vertical li:hover > ul, ul.sf-menu.sf-vertical li.sfHover > ul {
+  //left: 19.5em;
+}
+//sub menu right alignment for 2 col left sidebar
+ul.sf-menu.sf-vertical li:hover > ul, ul.sf-menu.sf-vertical li.sfHover > ul {
+  //left: 12.5em;
+  left: 10em;
+}
+
+//effects anything smaller than shown below
+@media screen and (max-width: 1040px) {
+  //sub menu right alignment for 2 col left sidebar
+  ul.sf-menu.sf-vertical li:hover > ul, ul.sf-menu.sf-vertical li.sfHover > ul {
+    //left: 12.5em;
+    left: 9em;
+  }
+}
+
+//effects anything larger than shown below
+@media screen and (min-width: 1040px) {
+  //sub menu right alignment for 2 col left sidebar
+  ul.sf-menu.sf-vertical li:hover > ul, ul.sf-menu.sf-vertical li.sfHover > ul {
+    left: 12em;
+    //left: 10em;
+  }
+}
+
+.sidebar h2 {
+  color: var(--teal)!important;
+  margin: .8rem 0 0.5rem 0;
+  border-bottom: none;
+  padding-bottom: 5px;
+  text-shadow: none;
+  font-size: 1.071em;
+  line-height: 1.2;
+}
+.sidebar-menu-block ul li a {
+  //padding: 0.4rem 0.7rem 0.4rem .2rem !important;
+  padding: 0.4rem 0.8rem 0.4rem .1rem !important;
+  border-bottom: 1px solid var(--medium-grey)!important;
+}
+//Menu block left sidebar background color
+.sidebar-menu-block ul li a {
+  background-color: var(--light-grey)!important;
+}
+.sidebar-menu-block ul li a {
+  color: var(--grey)!important;
+  text-decoration: none;
+}
+.sidebar-menu-block ul li a:hover {
+  color: var(--teal)!important;
+}
+
+// Update, they want to hide the sub menu arrows
+ul.sf-menu .sf-sub-indicator {
+  display: none;
+}
+//left sidebar menu arrow sub menu position
+
+ul.sf-menu .sf-sub-indicator {
+  //margin: 0 0 0 5px;
+}
+ul.sf-menu .sf-sub-indicator {
+  //right: 0.1em;
+}
+
+
+//Right Drupal sidebar add margin top
+// so it can  push content down to same level as the body content
+.sidebar_second {
+  margin-top: 2rem;
+}
+
+// Document download media page style
+.path-media {
+  .field--name-name {
+    font-family: "Raleway ExtraBold", Verdana, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--dark-green);
+    margin: 0 0 1rem 0;
+    display: block;
+  }
+
+}
+
+
+// Landing page style
+// Scope to web page content type >  node--type-web-page
+.node--type-web-page {
+}
+
+// landing page h1 page title teal
+#block-barrio-sub-theme-page-title > div.content > h1 {
+  color: var(--dark-green)!important;
+}
+
+// breadcrumb icon override
+.breadcrumb-item+.breadcrumb-item::before {
+  content: var(--bs-breadcrumb-divider, ">");
+}
+
+// ESCWEB-8911 administration Adjust menu padding too long
+.toolbar-menu-administration .toolbar-menu ul li a {
+  padding: 0.4rem 0.5rem !important;
+}
+
+// ESCWEB-8911 administration Adjust menu padding too long
+.toolbar-menu-administration .toolbar-menu ul li a {
+  padding: 0.4rem 0.5rem !important;
+}
+
+// Ckeditor Call out box style 1
+p.call-out-1 {
+  background-color: var(--lightest-green)!important;
+  border-left: 4px solid var(--dark-green);
+  display: block;
+  width: 100%;
+  height: auto;
+  //padding: 1rem .5rem;
+  padding: 1rem .5rem 1rem 4.5rem!important;
+  text-indent: unset!important;
+  margin: 1rem 0;
+  text-align: left;
+  background-image: url("../assets/images/policy-call-out-1.png");
+  background-repeat: no-repeat;
+  background-position: top .5rem left 1rem;
+}
+
+// Views usajobs header images
+.usajobs-header {
+}
+
+// Content type layout - USAjobs
+.node--type-usajobs {
+  .field__label {
+    font-weight: bold;
+    padding-right: .5rem;
+  }
+  .field--label-inline .field__label::after {
+    content: ": ";
+  }
+  .field--label-inline .field__item{
+    padding-bottom: .9rem;
+  }
+  .field--name-field-usajobs-organization-name,
+  .field--type-string field--label-inline {
+    font-weight: bold;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--green);
+  }
+  .field--name-field-usajobs-job-summary{
+    width: 100%;
+    height: auto;
+    padding: 0.5rem 1rem;
+    margin: 0 0 .5rem 0;
+    border-radius: 1rem;
+    background-color: var(--lightest-green);
+  }
+}
+
+// Content type layout - Important Dates
+.node--type-important-dates {
+  .field__label {
+    font-weight: bold;
+    padding-right: .5rem;
+  }
+  .field--label-inline .field__label::after {
+    content: ": ";
+  }
+}
+
+// Content type layout - Biography
+.node--type-biography {
+  .block-field-blocknodebiographyfield-bio-job-title {
+    font-size: 1.17rem;
+    font-weight: 700;
+    color: var(--darkest-grey);
+  }
+  //add space below fields
+  .block-field-blocknodebiographyfield-bio-job-title,
+  .field--name-field-bio-organization {
+      margin-bottom: .5rem;
+  }
+  .field--name-field-bio-award-name {
+    //remove space below field
+    margin: 0 .8rem 0 0;
+    display: inline;
+    float: left;
+  }
+  .field--name-field-bio-award-name a{
+    color: var(--black);
+    font-style: italic;
+  }
+  .field--name-field-bio-year-of-award {
+    display: inline;
+    font-style: italic;
+  }
+  .field--name-body {
+    //display: block;
+    margin-top: 1rem;
+    clear: both;
+  }
+  .field--name-field-bio-caption {
+    color: var(--dark-grey);
+    font-style: italic;
+  }
+  .field--name-field-bio-caption:before {
+    content: open-quote;
+    font-size: 2em;
+    line-height: 0.1em;
+    margin-right: 0.25em;
+    vertical-align: -0.4em;
+  }
+  .field--name-field-bio-caption:after {
+    content: close-quote;
+    font-size: 2em;
+    line-height: 0.1em;
+    margin-right: 0.25em;
+    vertical-align: -0.4em;
+  }
+}
+
+// Content type layout - Kudos
+.node--type-kudos {
+  .field__label {
+    font-weight: bold;
+    padding-right: .5rem;
+  }
+  .field--label-inline .field__label::after {
+    content: ": ";
+  }
+  .field--type-email.field--label-inline {
+    padding-bottom: .6rem;
+  }
+}
+
+// Content type layout - Expression of Interest EOI Announcement
+.node--type-job-posting {
+  .field__label {
+    font-weight: bold;
+    padding-right: .5rem;
+  }
+  .field--label-inline .field__label::after {
+    content: ": ";
+  }
+  .field--label-above .field__label::after{
+    content: ": ";
+  }
+  .field--name-field-who-can-apply-details .field__label::after {
+    //content: ": ";
+  }
+  .field--name-field-job-term-length .field__label::after {
+    content: ": ";
+  }
+
+  .field--name-field-job-term-length .field__label {
+    //display: block;
+    padding-bottom: .4rem;
+  }
+}
+
+
+.node--type-job-posting .field--label-inline {
+  display: flex;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--light-grey);
+  margin-bottom: 0.5rem;
+}
+
+.node--type-job-posting .field--label-above {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--light-grey);
+  margin-bottom: 0.5rem;
+}
+
+// Content type layout - Functional directory
+.node--type-functional-directory {
+  .field__label {
+    font-weight: bold;
+    padding-right: .5rem;
+  }
+  .field--label-inline .field__label::after {
+    content: ": ";
+  }
+  .field--label-above .field__label::after{
+    content: ": ";
+  }
+  .field--name-field-who-can-apply-details .field__label::after {
+    //content: ": ";
+  }
+  .field--name-field-job-term-length .field__label::after {
+    content: ": ";
+  }
+
+  .field--name-field-job-term-length .field__label {
+    //display: block;
+    padding-bottom: .4rem;
+  }
+}
+
+// field Departmental element, make comma separated values flow inline
+.node--type-functional-directory {
+  .field__item {
+    display: inline;
+    list-style: none;
+    padding-right: 1rem;
+    line-height: 1.5!important;
+  }
+}
+
+
+.node--type-functional-directory .field--label-inline {
+  display: flex;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--light-grey);
+  margin-bottom: 0.5rem;
+}
+
+// Custom Drupal blocks
+.block-announcement-link {
+  .block-title {
+    margin: 0;
+    padding: 0;
+    line-height: 1em;
+  }
+  .block-body {
+  }
+  text-align: center;
+  width: 80%;
+  height: auto;
+  padding: .5rem .5rem;
+  margin: 0 0 .8rem 0;
+  border-radius: 1rem;
+  background-color: var(--lightest-green);
+}
+.block-eoi-announcement {
+  width: 100%;
+  height: auto;
+  padding: .5rem 1rem;
+  margin: 1rem 0 0 0;
+  border-radius: 1rem;
+  background-color: var(--lightest-green);
+}
+
+// Solr search field in header desktop
+.search-box-header-desktop {
+  display: block;
+  padding: 1rem 0 0 0;
+  margin: 0;
+  .flex-wrap {
+    flex-wrap: wrap!important;
+    justify-content: end;
+  }
+}
+
+// search box input field
+.search-box-header-desktop .form-control,
+.search-box-header-mobile .form-control {
+  border-radius: 0 !important;
+  height: 1.5rem;
+  background: white;
+}
+// search box submit button
+.search-box-header-desktop .btn-primary,
+.search-box-header-mobile .btn-primary {
+  float: left;
+  width: 20px;
+  height: 1.5rem;
+  border-radius: 0 !important;
+  background-image: url(../assets/images/search.png);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-color: var(--dark-grey);
+}
+// Hide the search view label
+// 508 chrome wave error, missing form label - hide label
+// and allow screen readers to read it
+.block-views-exposed-filter-blocksearch-page-1 label {
+  position: absolute;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  width: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+}
+// Hide submit button text 'search' in the header
+.search-box-header-desktop [id*='edit-submit-search'],
+.search-box-header-mobile [id*='edit-submit-search'] {
+  font-size: 0;
+}
+
+// search box width desktop
+// effects anything larger than shown below
+@media screen and (min-width: 768px) {
+  .search-box-header-desktop .form-control {
+    width: 310px;
+  }
+}
+
+// expand desktop search on click
+// effects anything larger than shown below
+@media screen and (min-width: 768px) {
+  .search-box-header-desktop .form-control:focus {
+    width: 365px;
+  }
+}
+
+
+// Solr search field in header mobile
+.search-box-header-mobile {
+  display: block;
+  padding: 0 0 0 0;
+  margin: 0 0 .3rem 0;
+}
+//effects anything smaller than shown below
+@media screen and (max-width: 500px) {
+  .search-box-header-mobile {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+// Solr search field result listing
+.solr-search-results .views-row {
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--darkest-grey);
+  margin-bottom: .5rem;
+}
+
+// Solr add h2 style to results title
+.solr-search-results .views-row div.views-field.views-field-title {
+  font-size: 1.17rem;
+  font-weight: 700;
+  color: var(--darkest-grey);
+}
+.solr-search-results div.views-field.views-field-name {
+  font-size: 1.17rem;
+  font-weight: 700;
+  color: var(--darkest-grey);
+}
+
+// embedded videos in ckeditor
+.media-oembed-content{
+  width: 80%;
+  height: 400px;
+}
+
+// View Presidential Rank Award Winners
+.presidential-award-winners {
+  .views-view-responsive-grid__item-inner {
+    text-align: center;
+  }
+  .js-form-item-field-bio-award-name-target-id {
+    margin-right: 2rem;
+  }
+}
+// View documents
+.view-documents {
+  legend {
+    margin-bottom: unset;
+    font-size: unset;
+    line-height: unset;
+  }
+}
+
+// flag module - Follow content block
+.flag {
+  background-color: var(--lightest-green) !important;
+  border-left: 4px solid var(--dark-green);
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 1rem 0.5rem;
+  margin: 2.5rem 0 1rem 0;
+  text-align: left;
+  //text-indent: 4rem;
+  //background-image: url(../assets/images/policy-call-out-1.png);
+  //background-repeat: no-repeat;
+  //background-position: top 0.5rem left 1rem;
+}
+
+// admin dashboard menus
+.admin-dashboard-3-card  {
+  margin-bottom: 2rem;
+}
+.admin-dashboard-3-card .card {
+  padding: .8rem;
+  h2 {
+    text-align: left;
+  }
+  text-align: left;
+  border:1px solid grey;
+  border-radius: 1rem;
+  width: 96%;
+  margin: 0 auto;
+}
+
+.admin-dash-menu {
+  .nav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    text-align: left;
+  }
+  .navlink {
+    padding: 0 0 .3rem 0;
+  }
+  li {
+    text-align: left;
+  }
+  li a {
+    padding: 0 0 .3rem .4rem;
+  }
+  li a:hover {
+    text-decoration: underline;
+  }
+}
+.admin-dash-menu ul.nav li a  {
+
+}
+
+
+// admin dashboard
+.admin-dashboard-1-card .card {
+  //padding: .8rem;
+  h2 {
+    text-align: left;
+  }
+  text-align: left;
+  border:none!important;
+  width: 96%;
+  margin: 0 auto;
+}
+
+// Add bottom padding to all admin dashboard moderation views
+div[class*="block-views-blockmoderation-for-administration-dashboard-block-"] {
+  margin-bottom: 2rem;
+}
+
+.block-views-blockwho-s-online-who-s-online-block {
+  margin-bottom: 2rem;
+}
+
+// button style for admin dashboard moderation views
+div[class*="block-views-blockmoderation-for-administration-dashboard-block-"] {
+  .more-link {
+    display: inline;
+    background-color: var(--dark-purple) !important;
+    border: 2px solid var(--black) !important;
+    padding: 0.4rem 1.2rem;
+    font-size: 1.2rem;
+    border-radius: 1.5rem;
+  }
+  .more-link a{
+    color: var(--white);
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
+
+// Paragraph Carousel-multi-image
+// Slick Carousel multi image slider
+// THis is not using the Drupal slick module
+
+// Important Fix slick .slick-track class
+// apply this to trigger class
+.multiple-items {
+  overflow: hidden;
+  min-width: 100%;
+  width: 0;
+}
+
+// Fix issue .slick-track width is variable too wide
+// Important Fix slick .slick-track class
+// apply this to trigger class
+.slick {
+  overflow: hidden;
+  min-width: 100%;
+  width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+// Slick Carousel buttons
+.carousel-multi-image {
+  .slick-prev {
+    cursor: pointer;
+    display: block;
+    background-color: white;
+    position: absolute;
+    z-index: 1000;
+    //top: 44%!important;
+    top: 9rem !important;
+    transform: translateY(-50%);
+    //border-radius: 0 1rem 1rem 0;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    color: transparent;
+    font-size:0;
+    border: none;
+  }
+}
+
+.carousel-multi-image {
+  .slick-prev::before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 2.1rem;
+    content: "\f104";
+    color: var(--dark-green);
+    //position: absolute;
+    //top: -.1rem !important;
+  }
+  .slick-next::before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 2.1rem;
+    content: "\f105";
+    color: var(--dark-green);
+    //position: absolute;
+    //top: -.1rem !important;
+  }
+  .slick-prev.slick-disabled:before, .slick-next.slick-disabled:before {
+    opacity: unset;
+  }
+  //add focus state to next and prev buttons
+  .slick-next:active,
+  .slick-next:focus,
+  .slick-prev:active,
+  .slick-prev:focus {
+    background-color: var(--light-green);
+  }
+
+}
+
+.carousel-multi-image {
+  span.slick-prev.slick-arrow > i {
+    color: var(--dark-green);
+    transform: translate(10%, -12%);
+  }
+
+  span.slick-next.slick-arrow > i {
+    color: var(--dark-green);
+    transform: translate(30%, -12%);
+  }
+  span.slick-prev.slick-arrow > i:hover,
+  span.slick-next.slick-arrow > i:hover {
+    color: var(--light-green);
+  }
+  .slick-prev:hover, .slick-prev:focus, .slick-next:hover, .slick-next:focus {
+    outline: none;
+
+  }
+}
+
+.carousel-multi-image {
+  .slick-next {
+    cursor: pointer;
+    display: block;
+    background-color: white;
+    position: absolute;
+    //right: 0px;
+    right: 8px;
+    //top: 44%!important;
+    top: 9rem !important;
+    transform: translateY(-50%);
+    z-index: 1000;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    color: transparent;
+    font-size:0;
+    border: none;
+  }
+}
+
+.carousel-multi-image {
+  .slick-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+.node--type-web-page .carousel-multi-image .title-header {
+  color: var(--green);
+}
+
+.carousel-multi-image .title-header {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.carousel-multi-image .title {
+  padding-top: .5rem;
+  color: var(--black);
+  font-weight: bold;
+  .title a{
+    color: var(--black);
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
+
+//Override and remove field image padding
+.carousel-multi-image .carousel-body {
+  .field--type-image,
+  .field--type-image img,
+  .field--name-field-user-picture img {
+    margin: 0!important;
+  }
+}
+
+.carousel-multi-image .carousel-body {
+  margin-right: .5rem;
+}
+
+// Add padding to slides in mobile display
+// effects anything smaller than shown below
+@media screen and (max-width: 760px) {
+  .carousel-multi-image .carousel-body {
+    //padding-right: 1rem;
+  }
+}
+
+.carousel-multi-image .carousel-image {
+  display:table;
+  //display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  //object-fit: cover;
+}
+
+//.slick-slide img {
+//  display: block;
+//  height: 190px;
+//  width: 100% !important;
+//  object-fit: cover;
+//}
+
+.carousel-image img {
+  display:table;
+  //display: block;
+  height: 190px;
+  width: 100% !important;
+  object-fit: cover;
+  border-radius: 0 0 1rem 1rem;
+}
+.carousel-icon  {
+  background-color: var(--dark-green);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 190px;
+  //height: auto;
+  //width: 100% !important;
+  border-radius: 0 0 1rem 1rem;
+
+}
+.carousel-icon img {
+  //height: 50%!important;
+  //width: 50%!important;
+  //width: 100% !important;
+  max-height: 125px;
+  max-width: 125px;
+}
+
+.carousel-multi-image .carousel-image img {
+}
+
+.carousel-image .content img {
+}
+
+.carousel-multi-image .b-border {
+  width: 100%;
+  height: .5rem;
+  background-color: var(--dark-green) !important;
+}
+
+//hide slick carousel until slick js fires
+.multiple-items {
+  visibility: hidden;
+}
+.multiple-items.slick-initialized {
+  visibility: visible;
+}
+
+// News Content type
+// Center the news page title
+.news-content-type-node {
+    .title {
+      text-align: center!important;
+      justify-content: center!important;
+      padding: 0 1rem 0 1rem;
+    }
+}
+// Title header background color views rewrite
+.news-title-background-purple,
+.news-title-background-teal,
+.news-title-background-green,
+.news-title-background-gold,
+.news-title-background-blue,
+.news-title-background-red {
+  display: flex!important;
+  justify-content: center!important;
+  align-items: center!important;
+  height: 180px;
+  width: 100%;
+  h1 {
+    color: var(--white)!important;
+  }
+  .title {
+    display: block;
+  }
+}
+.news-title-background-purple {
+  background: linear-gradient(0deg, rgba(113,17,87,1) 0%, rgba(165,74,140,1) 50%);
+}
+.news-title-background-teal {
+  background: linear-gradient(0deg, rgba(2,55,56,1) 0%, rgba(0,155,158,1) 50%);
+}
+
+.news-title-background-green {
+  background: linear-gradient(0deg, rgba(94,122,36,1) 0%, rgba(126,160,55,1) 50%);
+}
+
+.news-title-background-gold {
+  background: linear-gradient(0deg, rgba(158,103,8,1) 0%, rgba(205,131,4,1) 50%);
+}
+
+.news-title-background-blue {
+  background: linear-gradient(0deg, rgba(9,78,108,1) 0%, rgba(0,125,179,1) 50%);
+}
+
+.news-title-background-red {
+  background: linear-gradient(0deg, rgba(164,29,19,1) 0%, rgba(226,37,24,1) 50%);
+}
+
+.field--name-field-date-news {
+  display: block;
+  padding: 1rem 0 .5rem 0;
+  text-align: center;
+  width: 100%;
+  display: block;
+  color: var(--dark-grey)!important;
+  //font-weight: bold;
+  //background-color: var(--dark-grey);
+}
+
+// News listing view page
+.news-listing-page {
+  .row>* {
+    margin-bottom: 2.5rem;
+  }
+  .views-field-field-date-news {
+    color: var(--dark-grey);
+  }
+  .field--name-field-media-image,
+  .views-field-field-news-image {
+    max-width: 100%;
+    height: auto;
+    float: left;
+    display: table;
+    //padding-right: 1rem;
+    .field--name-field-media-image {
+      //padding-right: .5rem;
+    }
+    img {
+      height: 140px;
+      padding-right: 1rem;
+    }
+  }
+}
+
+.news-listing-page .views-row {
+  display: block;
+  clear: both;
+}
+
+// Drupal Slick module overrides
+// News Carousel Paragraph using slick module
+.view-news-carousel-paragraph {
+  .views-field views-field-field-news-image {
+    border-radius: 0 0 1rem 1rem;
+  }
+  img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    //padding-right: 1rem;
+    border-radius: 0 0 1rem 1rem;
+  }
+  .field--type-image img, .field--name-field-user-picture img {
+    margin: 0!important;
+  }
+  .views-field-title {
+    padding-top: 0.5rem;
+    color: var(--black);
+    font-weight: bold;
+  }
+  .views-field-field-date-news {
+    padding-top: 0.5rem;
+    color: var(--dark-grey);
+
+  }
+  .slick-slide{
+    margin-right: .5rem;
+  }
+}
+
+.news-carousel-paragraph-footer {
+  margin: .4rem 0 .5rem 0;
+  padding: .1rem 0 .5rem 0;
+  text-align: center;
+  align-items: center;
+  .card-button:first-child {
+    margin-right: 1rem;
+  }
+}
+
+//Important make text selectable inside slick slider
+.slick-wrapper, .slick, .slick * {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+.slick-slide .carousel-text {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+.slick-slide .title {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+
+.view-news-carousel-paragraph {
+  @media (min-width: 560px) {
+    .field--type-image {
+      margin: 0!important;
+    }
+  }
+}
+
+.news-carousel-paragraph {
+  padding: 1rem .7rem .5rem .7rem;
+  //padding: 0;
+  margin: 0;
+  .title-header {
+    text-align: center;
+    color: var(--green);
+    margin-bottom: 1rem;
+  }
+  .field--name-field-paragraph-title-header {
+    font-family: "Raleway ExtraBold", Verdana, sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--green);
+    margin-bottom: 1rem;
+  }
+}
+
+//news-carousel buttons
+.slick .slick-prev {
+  cursor: pointer;
+  display: block;
+  background-color: white;
+  position: absolute;
+  z-index: 1000;
+  top: -2.5rem!important;
+  left: 0;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+}
+
+.slick .slick-prev::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f104";
+  color: var(--dark-green);
+}
+.slick-prev.slick-disabled:before, .slick-next.slick-disabled:before {
+  opacity: unset;
+}
+.slick .slick-next::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f105";
+  color: var(--dark-green);
+}
+
+
+.slick {
+  .slick-next {
+    cursor: pointer;
+    display: block;
+    background-color: white;
+    position: absolute;
+    z-index: 1000;
+    top: -2.5rem!important;
+    right: 0.4rem;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+  }
+}
+
+.slick {
+  span.slick-prev.slick-arrow > i {
+    color: var(--dark-green);
+    transform: translate(10%, -12%);
+  }
+
+  span.slick-next.slick-arrow > i {
+    color: var(--dark-green);
+    transform: translate(30%, -12%);
+  }
+  span.slick-prev.slick-arrow > i:hover,
+  span.slick-next.slick-arrow > i:hover {
+    color: var(--light-green);
+  }
+  .slick-prev:hover, .slick-prev:focus, .slick-next:hover, .slick-next:focus {
+    outline: none;
+
+  }
+}
+
+// Paragraph Integrated Wellness interactive video
+// Uses Iframe markup in twig
+
+.integrated-wellness .title-header {
+  color: var(--green);
+  text-align: center;
+  padding-top: .5rem;
+}
+
+.paragraph--type--interactive-video-iw {
+  display: block;
+}
+
+.integrated-wellness-container{
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+
+.integrated-wellness {
+  //background-color: #2a93ef;
+  display: block;
+  //height: 450px;
+  //width: 100%;
+  //height: 80%;
+  //width: 80%;
+  //text-align: center;
+  //justify-content: center;
+  //align-items: center;
+
+  #frame {
+    //width: 700px!important;
+    //height: 208px!important;
+  }
+
+  .responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+// Sidebar menu
+
+.sidebar-menu-block-expanded {
+  .nav-link {
+    margin-right: .9rem;
+    padding: 0 0 .3rem 0;
+    color: unset;
+    text-decoration: none;
+  }
+
+  ul > li.nav-item.menu-item--expanded.menu-item--active-trail > a:before {
+    font-family: "Font Awesome 5 Free";
+    display: inline-flex;
+    font-weight: 900;
+    content: "\f107";
+    color: black;
+    font-size: 1rem;
+    float: right;
+    clear: both;
+    right: 5px;
+  }
+
+  ul.nav {
+    margin: 0!important;
+    a:hover {
+      text-decoration: underline;
+      color: var(--teal) !important;
+    }
+    li {
+      padding: 0 0 .2rem 0;
+      //border-bottom: 1px solid var(--medium-grey) !important;
+      line-height: 1.2rem;
+      width: 100%;
+    }
+    a.active {
+      font-weight: bold!important;
+      width: 100%;
+      //padding: 2rem;
+      //background-color: var(--medium-grey)!important;
+    }
+
+    //a.is-active:before {
+    //
+    //  display: none;
+    //  font-weight: 900;
+    //
+    //}
+
+    .menu-item--expanded .menu-item--active-trail a:after {
+      font-family: "Font Awesome 5 Free";
+      display: inline-flex;
+      font-weight: 900;
+      //content: "\f107";
+      color: black;
+      font-size: 1rem;
+      //margin-right: .4rem;
+      //margin-left: 0;
+      //position: absolute;
+      //bottom: .2rem;
+      //float: right;
+      //clear: both;
+      //right: 5px;
+    }
+
+
+    // this is causing a problem
+    //a.active:before {
+    //  font-family: "Font Awesome 5 Free";
+    //  display: inline-flex;
+    //  font-weight: 900;
+    //  content: "\f107";
+    //  color: black;
+    //  font-size: 1rem;
+    //   float: right;
+    //  clear: both;
+    //  right: 5px;
+    //}
+
+    a.active:hover:before {
+      text-decoration: underline;
+      color: var(--teal) !important;
+    }
+    li.menu-item--collapsed:before  {
+      font-family: "Font Awesome 5 Free";
+      display: inline-flex;
+      font-weight: 900;
+      content: "\f107";
+      color: black;
+      font-size: 1rem;
+      //margin-right: .4rem;
+      //margin-left: 0;
+      //position: absolute;
+      //bottom: .2rem;
+      float: right;
+      clear: both;
+      right: 5px;
+    }
+    li.menu-item--collapsed:hover:before {
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      content: "\f107";
+      color: var(--teal) !important;
+      text-decoration: underline;
+
+    }
+    // current page link
+    a.is-active {
+      color: var(--teal)!important;
+      font-weight: bold!important;
+      background-color: #f3f1f1;
+      width: 100%;
+      //background-color: var(--light-teal)!important;
+    }
+    //do not add an arrow icon to the current page link
+    //a.is-active:before {
+    //  font-size: 1px;
+    //}
+    //do not add an arrow icon to the current page link
+    ul > li.nav-item.menu-item--active-trail > a:before {
+      font-size: 1px;
+    }
+
+  }
+  ul.menu {
+    margin: 0 0 0 0;
+    //padding: 0 0 0 0;
+    padding: 0 0 0 .7rem;
+    border-left: 2px solid grey;
+  }
+  ul.menu li{
+    list-style-type: none!important;
+    padding: 0 .3rem 0 0;
+  }
+}
+
+// Mobile Sidebar menu
+// effects anything smaller than shown below
+
+@media screen and (max-width: 767px) {
+.sidebar-menu-block-expanded {
+  ul.nav li {
+    float: left;
+    width: 400px;
+  }
+  ul.menu li {
+    width: 400px;
+  }
+  }
+}
+
+// Functional directory content
+
+// Functional directory view
+.views-exposed-form-functional-directory-page-1 {
+
+}
+
+#views-exposed-form-functional-directory-page-1  {
+    //background-color: red;
+  //wildcard add padding right to all select lists inside the form
+  [class*='js-form-item-field-']{
+    padding-right: 1rem;
+  }
+}
+
+// results counter padding
+.view-functional-directory {
+  .view-header {
+    padding-bottom: 1rem;
+
+  }
+}
+// Add Commas to list field DE
+.field--name-field-departmental-element-new .field__item::after {
+  content: ', ';
+}
+.field--name-field-departmental-element-new .field__item:last-child:after {
+  content: ''!important;
+}
+// Add Commas to list field Topics
+.field--name-field-topics .field__item::after {
+  content: ', ';
+}
+.field--name-field-topics .field__item:last-child:after {
+  content: ''!important;
+}
+
+// Add to Cal module overrides of the Event Node
+// https://www.drupal.org/project/addtocal
+// Hide unwanted Add to cal mail options
+// Works together with javascript in - /js/global.js
+.node--type-event {
+  li[data-addtocal-type=google],
+  li[data-addtocal-type=yahoo],
+  li[data-addtocal-type=web_outlook],
+  li[data-addtocal-type=web_office] {
+    display: none;
+  }
+}
+
+//Style the iCal /MS Outlook link as a button
+.node--type-event {
+  ul.addtocal-links {
+    padding: .5rem 0 1rem 0;
+    margin: 0;
+    //float: right;
+    //clear: both;
+  }
+
+  li[data-addtocal-type=ics] {
+    list-style-type: none;
+  }
+
+  li.addtocal-link a {
+    color: white;
+    display: inline;
+    background-color: var(--dark-purple) !important;
+    border: 2px solid var(--black) !important;
+    padding: 0.4rem 1.2rem;
+    font-size: 1.2rem;
+    border-radius: 1.5rem;
+    text-decoration: none!important;
+  }
+
+  li.addtocal-link a:hover {
+    background-color: #085db9;
+    color: white;
+  }
+
+  //Add Font Awesome to link
+  li.addtocal-link a::before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\2b";
+    color: white;
+    display: inline;
+    font-size: 2rem;
+    padding-right: .5rem;
+    position: relative;
+    bottom: -.2rem;
+    text-decoration: none!important;
+  }
+}

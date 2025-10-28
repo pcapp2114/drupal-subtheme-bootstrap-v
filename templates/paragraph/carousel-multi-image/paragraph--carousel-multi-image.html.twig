@@ -1,0 +1,285 @@
+{{ attach_library('bootstrap_barrio/slick') }}
+
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block content %}
+  <div{{ attributes.addClass(classes) }}>
+    <div class="clearfix"> {# start clearfix #}
+
+      <div class="carousel-multi-image">
+
+        {#  {{ content }} #}
+
+        <h2 class="title-header">
+          {{ content.field_paragraph_title_header.0 }}
+        </h2>
+
+        {# start slick trigger class carousel multi image  #}
+        <div class="multiple-items">
+
+         <div> {# start carousel item 1 #}
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_1.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_1.0 }}
+                </div>
+              {% endif %}
+
+
+
+              {% if paragraph.field_paragraph_link_1.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_1[0]['#url']|render }}">{{ content.field_paragraph_title_1.0 }}</a>
+                </div>
+              {% else %}
+              <div class="title">{{ content.field_paragraph_title_1.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_1.0 }}
+              </div>
+            </div>
+          </div> {# end carousel item 1#}
+
+
+          {# start carousel item 2 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_2.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_2.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_2.0 }}
+                </div>
+              {% endif %}
+
+
+              {% if paragraph.field_paragraph_link_2.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_2[0]['#url']|render }}">{{ content.field_paragraph_title_2.0 }}</a>
+                </div>
+              {% else %}
+              <div class="title">{{ content.field_paragraph_title_2.0 }}</div>
+              {% endif %}
+
+              <div class="carousel-text">{{ content.field_paragraph_text_2.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 2 #}
+
+
+          {# start carousel item 3 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_3.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_3.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_3.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_3.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_3[0]['#url']|render }}">{{ content.field_paragraph_title_3.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_3.0 }}</div>
+              {% endif %}
+
+              <div class="carousel-text">{{ content.field_paragraph_text_3.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 3 #}
+
+
+          {% if paragraph.field_paragraph_title_4.value %}
+          {# start carousel item 4 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_4.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_4.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_4.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_4.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_4[0]['#url']|render }}">{{ content.field_paragraph_title_4.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_4.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_4.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 4 #}
+          {% else %}
+          {% endif %}
+
+          {% if paragraph.field_paragraph_title_5.value %}
+          {# start carousel item 5 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_5.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_5.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_5.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_5.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_5[0]['#url']|render }}">{{ content.field_paragraph_title_5.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_5.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_5.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 5 #}
+          {% else %}
+          {% endif %}
+
+          {% if paragraph.field_paragraph_title_6.value %}
+          {# start carousel item 6 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_6.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_6.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_6.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_6.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_6[0]['#url']|render }}">{{ content.field_paragraph_title_6.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_6.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_6.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 6 #}
+          {% else %}
+          {% endif %}
+
+          {% if paragraph.field_paragraph_title_7.value %}
+          {# start carousel item 7 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_7.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_7.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_7.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_7.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_7[0]['#url']|render }}">{{ content.field_paragraph_title_7.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_7.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_7.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 7 #}
+          {% else %}
+          {% endif %}
+
+          {% if paragraph.field_paragraph_title_8.value %}
+          {# start carousel item 8 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_8.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_8.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_8.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_8.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_8[0]['#url']|render }}">{{ content.field_paragraph_title_8.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_8.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_8.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 8 #}
+          {% else %}
+          {% endif %}
+
+          {% if paragraph.field_paragraph_title_9.value %}
+          {# start carousel item 9 #}
+          <div>
+            <div class="carousel-body">
+
+              {% if paragraph.field_paragraph_display_icon_9.value == '1' %}
+                <div class="carousel-icon">{{ content.field_paragraph_image_9.0 }}
+                </div>
+              {% else %}
+                <div class="carousel-image">{{ content.field_paragraph_image_9.0 }}
+                </div>
+              {% endif %}
+
+              {% if paragraph.field_paragraph_link_9.value %}
+                <div class="title"><a
+                    href="{{ content.field_paragraph_link_9[0]['#url']|render }}">{{ content.field_paragraph_title_9.0 }}</a>
+                </div>
+              {% else %}
+                <div class="title">{{ content.field_paragraph_title_9.0 }}</div>
+              {% endif %}
+              <div class="carousel-text">{{ content.field_paragraph_text_9.0 }}
+              </div>
+            </div>
+          </div>
+          {# end carousel item 9 #}
+          {% else %}
+          {% endif %}
+
+
+        </div> {# end slick trigger class carousel multi image  #}
+
+        <div class="b-border"></div>
+
+      </div> {# end carousel-multi-image class #}
+
+
+    </div>{# end clearfix #}
+  </div> {# end attributes #}
+
+{% endblock content %}

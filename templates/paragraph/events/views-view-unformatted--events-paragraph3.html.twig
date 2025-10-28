@@ -1,0 +1,17 @@
+<article>
+  <div class="events-card-paragraph">
+
+    <div class="row g-3">
+      {% for row in rows %}
+        {{ row.content }}
+      {% endfor %}
+      <div class="events-footer">
+        {# Link to calendar and datatable #}
+        <a href="event-listings" title="View a list of all events" aria-label="View a list of all events" class="card-button" role="button">List View</a>
+        <a href="events-calendar" title="View the full calendar of events" aria-label="View the full calendar of events" class="card-button" role="button">Full calendar</a>
+
+      </div>
+    </div>
+
+  </div>
+</article>

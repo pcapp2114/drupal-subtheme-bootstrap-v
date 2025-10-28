@@ -1,0 +1,28 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block paragraph %}
+  <div{{ attributes.addClass(classes) }}>
+
+    <div class="integrated-wellness">
+      <div class="banner-inner">
+        {% if paragraph.field_paragraph_title_header.value %}
+        <h2 class="title-header">
+          {{ content.field_paragraph_title_header.0 }}
+        </h2>
+        {% endif %}
+
+        <div class="integrated-wellness-container">
+          <iframe class="responsive-iframe" src="/themes/custom/barrio_sub_theme/assets/video/integrated-wellness/story.html" title="Integrated Wellness"></iframe>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+{% endblock paragraph %}

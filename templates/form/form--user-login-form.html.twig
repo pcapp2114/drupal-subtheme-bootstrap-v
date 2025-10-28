@@ -1,0 +1,66 @@
+{#
+/**
+* @file
+* Template for the user login block.
+*/
+#}
+
+<div class="row">
+  <div class="col-sm">
+    <div class="login-form login-form__wrapper">
+      {{ attach_library('bootstrap_barrio/form') }}
+      <form{{ attributes }}>
+        <h3>For HC users with @hq.doe.gov or @hc.doe.gov email accounts. Click on <a href="/samllogin"
+                                                                                     title="DOE PIV Card Log In"
+                                                                                     role="link">DOE PIV Card Log In</a>
+        </h3>
+        <div class="smart-card-image-wrapper">
+          {# miniOrange login link text and image #}
+          <a href="/samllogin" title="DOE PIV Card Log In">
+            <img src="/themes/custom/barrio_sub_theme/assets/images/piv-login-image-v2.png"
+                 alt="DOE PIV Card Log In"></a>
+          <button type="button" class="smart-card-btn btn btn-success"><a href="/samllogin" title="DOE PIV Card Log In"
+                                                                          role="link">DOE PIV Card Log In</a></button>
+
+        </div>
+        <h3>For users with other email accounts, use the password login below</h3>
+        <div class="drupal-login">{{ children }}</div>
+
+
+      </form>
+    </div>
+  </div>
+  <div class="col-sm">
+    <h2>Welcome to HCnet</h2>
+    <p>Most content on HCnet can be accessed without logging in.</p>
+    <p>This login is <b>for HC employees only</b>, as it provides access to internal office content.</p>
+    <ul>
+      <li>HC employees with @hq.doe.gov and @hc.doe.gov email accounts may click on "DOE PIV Card Log In" to access this
+        content.
+      </li>
+      <li>HC employees with other email accounts (e.g., @wapa.gov, @bpa.gov) should log on with their username and
+        password.
+      </li>
+    </ul>
+
+    <h3>First time logging in?</h3>
+    <p>If this is your first time logging in, please click <a href="/user/register">Create New Account</a> and an HCnet
+      administrator will review your request. If you experience any issues logging in, please reach out to <a
+        href="/about-us/contact-us">Website Support.</a></p>
+
+  </div>
+</div>
+
+<div class="row">
+  <div class="col">
+    <h2 class="user-login-warning">Warning</h2>
+    <p>By logging into this website, you accept and acknowledge these terms: This is a Department of Energy (DOE)
+      computer system. DOE computer systems are provided for the processing of official U.S. government information
+      only. All data contained within DOE computer systems is owned by the DOE, and may be audited, intercepted,
+      recorded, read, copied, or captured in any manner and disclosed in any manner, by authorized personnel. THERE IS
+      NO RIGHT OF PRIVACY IN THIS SYSTEM. System personnel may disclose any potential evidence of crime found on DOE
+      computer systems to appropriate authorities. USE OF THIS SYSTEM BY ANY USER, AUTHORIZED OR UNAUTHORIZED,
+      CONSTITUTES CONSENT TO THIS AUDITING, INTERCEPTION, RECORDING, READING, COPYING, CAPTURING, and DISCLOSURE OF
+      COMPUTER ACTIVITY.</p>
+  </div>
+</div>

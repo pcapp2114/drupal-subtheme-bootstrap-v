@@ -1,0 +1,36 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block paragraph %}
+  <div{{ attributes.addClass(classes) }}>
+
+    {% block content %}
+      <section class="events">
+        <div class="banner-inner">
+          <h2 class="events-header">
+            {{ content.field_paragraph_title_header.0 }}
+          </h2>
+
+          {% if paragraph.field_event_type.value == "homepage" %}
+            {{ content.field_homepage.0 }}
+          {% elseif paragraph.field_event_type.value == "training" %}
+            {{ content.field_training.0 }}
+          {% elseif paragraph.field_event_type.value == "benefits" %}
+            {{ content.field_benefits.0 }}
+          {% elseif paragraph.field_event_type.value == "recruitment" %}
+            {{ content.field_recruitment.0 }}
+          {% elseif paragraph.field_event_type.value == "executives" %}
+            {{ content.field_executives.0 }}
+          {% elseif paragraph.field_event_type.value == "hccommunity" %}
+            {{ content.field_hc_community.0 }}
+          {% endif %}
+        </div>
+      </section>
+
+    {% endblock %}
+  </div>
+{% endblock paragraph %}

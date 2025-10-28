@@ -1,0 +1,48 @@
+<header class="header clearfix" role="banner" aria-label="Site header">
+  {{ page.government_site }}
+  {{ page.header_logo }}
+  {{ page.menu }}
+  {{ page.bar_line }}
+</header>
+
+<div class="banner-node clearfix">
+
+  {% block content %}
+    <div id="main" class="{{ container }}">
+      <div class="row row-offcanvas row-offcanvas-left clearfix">
+
+        <main{{ content_attributes.addClass('order-md-2') }}>
+          <section class="section">
+            <a id="main-content" tabindex="-1"></a>
+            {{ page.content }}
+          </section>
+        </main>
+
+        {% if page.sidebar_first %}
+          <div{{ sidebar_first_attributes.addClass('left-sidebar, order-1') }}>
+            <aside class="section" role="complementary">
+              {{ page.sidebar_first }}
+            </aside>
+          </div>
+        {% endif %}
+
+        {% if page.sidebar_second %}
+          <div{{ sidebar_second_attributes.addClass('right-sidebar, order-3') }}>
+            <aside class="section" role="complementary">
+              {{ page.sidebar_second }}
+            </aside>
+          </div>
+        {% endif %}
+
+      </div>
+    </div>
+  {% endblock %}
+
+</div> {# end banner-node #}
+
+{% block footer %}
+  {% if page.footer_first %}
+    {{ page.footer_first }}
+  {% endif %}
+  {{ page.footer }}
+{% endblock %}

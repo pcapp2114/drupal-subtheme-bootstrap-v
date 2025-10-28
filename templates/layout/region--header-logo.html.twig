@@ -1,0 +1,80 @@
+<div class="banner-logo clearfix">
+  <div class="banner-inner">
+    <div class="d-flex">
+
+      <div class="d-none d-md-block">
+      <div class="main-logo-header-wrapper">
+        <span href="/" title="HCnet Homepage"" rel="home" class="main-logo-header">
+        <a class="main-logo-header__link" href="/" rel="home" title="HCnet Homepage">
+          <img src="/themes/custom/barrio_sub_theme/assets/images/logo-hcnet-1.png" alt="HCnet Home"></a>
+        </span>
+      </div>
+      </div>
+
+      <div class="d-none d-md-block">
+      <div class="mainmenu">
+        {# Display search form here for md and up #}
+          <div class="main-navigation-desktop">
+            {{ drupal_entity('block', 'mainnavigation') }}
+          </div>
+        </div>
+      </div>
+
+      <div class="ms-auto">
+        <div class="d-none d-md-block">
+        {# Display search, secondary here for md and up #}
+          <div class="d-flex flex-column">
+
+            <div class="secondary-menu d-flex justify-content-end">
+              {{ drupal_entity('block', 'barrio_sub_theme_secondarynavigation') }}
+            </div>
+
+            <div class="search-box-header-desktop">
+                {# Solr search here#}
+                {{ drupal_entity('block', 'barrio_sub_theme_exposedformsearchpage_1') }}
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>{# flex-row end #}
+
+    <div class="d-md-none">
+      <div class="d-flex justify-content-center main-logo-header">
+        <span href="/" title="HCnet Homepage"" rel="home" class="main-logo-header">
+        <a class="main-logo-header__link" href="/" rel="home" title="HCnet Homepage">
+          <img src="/themes/custom/barrio_sub_theme/assets/images/logo-hcnet-1.png" alt="HCnet Home"></a>
+        </span>
+      </div>
+    </div>
+
+  </div> {# banner inner end #}
+
+  {# Display search here for sm and down #}
+  <div class="d-md-none">
+    <div class="d-flex justify-content-center">
+      <div class="search-box-header-mobile">
+        {# Solr search here#}
+        {{ drupal_entity('block', 'barrio_sub_theme_exposedformsearchpage_1') }}
+    </div>
+  </div>
+  </div>
+
+  {# Display secondary nav here for sm and down #}
+  <div class="d-md-none">
+    <div class="d-flex justify-content-center secondary-menu">
+      {{ drupal_entity('block', 'barrio_sub_theme_secondarynavigation') }}
+    </div>
+  </div>
+
+</div>{# main div end #}
+
+{# Display main navigation for sm and down #}
+<div class="d-md-none">
+  <div class="d-flex">
+    <div class="main-navigation-mobile">
+      {{ drupal_entity('block', 'mainnavigation') }}
+    </div>
+  </div>
+</div>

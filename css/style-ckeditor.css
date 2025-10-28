@@ -1,0 +1,69 @@
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --lightest-green: #d9e5b6;
+  --light-green: #bbd18d;
+  --green: #7EA037;
+  --dark-green: #008180;
+  --light-blue: #bcdbf3;
+  --blue: #007DB3;
+  --dark-blue: #065a7e;
+  --darkest-blue: #043c54;
+  --light-grey: #E7E7E8;
+  --dark-grey: #7D7E80;
+  --darkest-grey: #414042;
+  --teal: #009B9E;
+  --light-teal: #d1eced;
+  --purple: #A54A8C;
+  --red: #E22518;
+  --gold: #CD8304;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Raleway ExtraBold", Verdana, sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.5;
+  margin-bottom: .5rem;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+h3 {
+  font-size: 1.17rem;
+  font-weight: 700;
+}
+h4 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+h5 {
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+/*Ckeditor Call out box style 1*/
+p.call-out-1 {
+  background-color: var(--lightest-green)!important;
+  border-left: 4px solid var(--dark-green);
+  display: block;
+  width: 80%;
+  height: auto;
+  padding: 1rem .5rem;
+  margin: 1rem 0;
+  text-align: left;
+}
+
+p.call-out-1:before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 400;
+  margin-right: 1rem;
+  content: "\f073";
+  color: var(--black);
+  display: inline;
+  font-size: 1.5rem;
+}

@@ -1,0 +1,26 @@
+name: HCnet Bootstrap Barrio SubTheme
+type: theme
+description: 'HCnet Bootstrap Barrio SubTheme.'
+core: 8.x
+core_version_requirement: ^8 || ^9|| ^10
+base theme: bootstrap_barrio
+
+libraries:
+  - barrio_sub_theme/bootstrap
+  - barrio_sub_theme/global-styling
+  - barrio_sub_theme/slick
+
+regions:
+  government_site: 'Government Site'
+  header_logo: 'Header Logo'
+  menu: 'Menu'
+  bar_line: 'Teal bar'
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  content: 'Content'
+  footer: 'Footer'
+
+ckeditor5-stylesheets:
+  - css/font-family.css
+  - css/style-ckeditor.css
+  - css/ckeditor-bootstrap-grid.css

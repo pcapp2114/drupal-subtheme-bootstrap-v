@@ -1,0 +1,69 @@
+<div class="footer-hc-banner-wrapper">
+
+</div>
+
+
+<footer class="banner-footer clearfix" aria-label="Footer">
+  <div class="banner-inner">
+    <div class="{{ container }}" role="contentinfo">
+
+      <div class="row">
+
+        <div class="col-sm-3">
+          <div class="footer-menu">
+            {# Skip link anchor is here #}
+            <a id="footer-links" tabindex="-1"></a>
+            <span class="footer-menu-icon-contact"></span>
+            <div class="footer-menu-title">Contact</div>
+            {# print the menu, it has been disabled #}
+            {{ drupal_entity('block', 'barrio_sub_theme_footercontactus') }}
+       {#<a href="mailto:hccommunications@hq.doe.gov">HC Communication</a>#}
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="footer-menu">
+            {# Skip link anchor is here #}
+            <a id="footer-links" tabindex="-1"></a>
+            <span class="footer-menu-icon-points"></span>
+            <div class="footer-menu-title">Jobs</div>
+            {# print the menu, it has been disabled #}
+            {{ drupal_entity('block', 'barrio_sub_theme_footerhrpointsofcontact') }}
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="footer-menu">
+            <span class="footer-menu-icon-web"></span>
+            <div class="footer-menu-title">Quick Links</div>
+            {# print the menu, it has been disabled #}
+            {{ drupal_entity('block', 'barrio_sub_theme_footerwebguidance') }}
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="footer-menu">
+            <span class="footer-menu-icon-links"></span>
+            <div class="footer-menu-title">Additional Resources</div>
+            {# print the menu, it has been disabled #}
+            {{ drupal_entity('block', 'barrio_sub_theme_footerquicklinks') }}
+          </div>
+        </div>
+
+        <div class="col-sm-12">
+          <div class="energy-footer-address">
+            <a class="footer-doe-image" href="https://www.energy.gov/" rel="canonical" title="Energy.gov">
+              <img src="/themes/custom/barrio_sub_theme/assets/images/doe-logo.png" alt="Energy.gov"></a>
+            <p>Office of the Chief Human Capital Officer<br>
+              1000 Independence Ave., SW<br>
+              Washington, DC 20585<br>
+              202-586-1234</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</footer>

@@ -1,0 +1,57 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block content %}
+  <div{{ attributes.addClass(classes) }}>
+
+    <div class="clearfix"> {# start clearfix #}
+
+      <div class="call-to-action-style-2">
+
+        <div class="card m-0"> {# start card #}
+          <div class="row g-0"> {# start row #}
+
+
+            {# Begin card 1 #}
+            <div class="col-sm-8">
+
+              <div class="image">
+                {{ content.field_paragraph_image_1.0 }}
+              </div>
+
+
+            </div> {# end col #}
+
+            {# Begin card 2 #}
+            <div class="col-sm-4">
+
+              <div class="card-body">
+                <h2 class="card-title">
+                  <a
+                    href="{{ content.field_paragraph_link_1[0]['#url']|render }}">{{ content.field_paragraph_title_1.0 }}</a>
+                </h2>
+
+                <div class="card-text">
+                  <div>
+                    {{ content.field_paragraph_text_1.0 }}
+                  </div>
+                </div>
+                <a href="{{ content.field_paragraph_link_1[0]['#url']|render }}" aria-label="Learn more about this article" class="card-button" role="button">Learn More</a>
+              </div>
+
+            </div> {# end col #}
+
+          </div>{# end row #}
+        </div> {# end card #}
+
+
+      </div> {# end call to action #}
+
+    </div>{# end clearfix #}
+
+  </div> {# end attributes #}
+{% endblock content %}

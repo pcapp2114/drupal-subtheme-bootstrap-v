@@ -1,0 +1,46 @@
+<div class="news-content-type-node">
+  {% if fields.field_title_background_color.content|render|striptags|trim == "Purple" %}
+  <div class="news-title-background-purple">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% elseif fields.field_title_background_color.content|render|striptags|trim == "Teal" %}
+  <div class="news-title-background-teal">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% elseif fields.field_title_background_color.content|render|striptags|trim == "Green" %}
+  <div class="news-title-background-green">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% elseif fields.field_title_background_color.content|render|striptags|trim == "Gold" %}
+  <div class="news-title-background-gold">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% elseif fields.field_title_background_color.content|render|striptags|trim == "Blue" %}
+  <div class="news-title-background-blue">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% elseif fields.field_title_background_color.content|render|striptags|trim == "Red" %}
+  <div class="news-title-background-red">
+    <h1 class="title">
+      {{ fields.title.content }}
+    </h1>
+  </div>
+
+{% endif %}
+
+</div>

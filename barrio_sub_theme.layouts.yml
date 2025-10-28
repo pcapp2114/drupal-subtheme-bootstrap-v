@@ -1,0 +1,56 @@
+2_columns_with_menu:
+  label: Bootstrap 2 columns for left sidebar menu
+  category: Bootstrap grid
+  path: layouts
+  template: 2-col-left-menu
+  default_region: first
+  icon_map:
+    - [first, second]
+  regions:
+    first:
+      label: First
+    second:
+      label: Second
+2_columns:
+  label: Bootstrap 2 columns
+  category: Bootstrap grid
+  path: layouts
+  template: 2-col
+  default_region: first
+  icon_map:
+    - [first, second]
+  regions:
+    first:
+      label: First
+    second:
+      label: Second
+3_columns:
+  label: Bootstrap 3 columns 33% 33% 33%
+  category: Bootstrap grid
+  path: layouts
+  template: 3-col
+  default_region: first
+  icon_map:
+    - [first, second, third]
+  regions:
+    first:
+      label: First
+    second:
+      label: Second
+    third:
+      label: Third
+3_columns_25_50_25:
+  label: Bootstrap 3 columns 25% 50% 25%
+  category: Bootstrap grid
+  path: layouts
+  template: 3-col-25-50-25
+  default_region: first
+  icon_map:
+    - [first, second, third]
+  regions:
+    first:
+      label: First
+    second:
+      label: Second
+    third:
+      label: Third

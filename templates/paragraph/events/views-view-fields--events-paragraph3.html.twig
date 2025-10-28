@@ -1,0 +1,51 @@
+<div class="col-sm-4">
+  <div class="events-card">
+
+    <div class="card h-100">
+      {% if fields.field_event_paragraph_image.content|render|striptags|trim is not empty %}
+        <div class="events-card_image-wrapper">
+          <div class="events-card__image">
+            {{ fields.field_event_paragraph_image.content }}
+          </div>
+
+        </div>
+      {% else %}
+        <div class="events-card_image-wrapper">
+          <div class="events-card__image">
+            <img src="/themes/custom/barrio_sub_theme/assets/images/event-paragraph-default.jpg" alt="HCnet">
+          </div>
+          <div class="events-card-image-month">
+            {{ fields.field_date_3.content }}
+          </div>
+
+        </div>
+      {% endif %}
+      <div class="card-title">
+        {{ fields.title.content }}
+      </div>
+      <p class="card-text">{{ fields.field_event_type.content }} Event</p>
+
+
+      <div class="card-body">
+        {# The body div must stay here for to equal height work h-100 #}
+      </div>
+      <div class="card-footer">
+
+        <div class="events-card__date">
+          {{ fields.field_event_date.content }}
+        </div>
+
+      </div>
+
+      <div class="card-footer-second">
+        {{ fields.view_node.content }}
+
+        {#    TODO add the add to cal feature #}
+
+      </div>
+
+    </div> {# end card #}
+
+  </div> {# end event card #}
+
+</div>{# end col #}

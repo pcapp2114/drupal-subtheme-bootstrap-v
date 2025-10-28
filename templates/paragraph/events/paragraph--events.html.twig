@@ -1,0 +1,22 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block paragraph %}
+  <div{{ attributes.addClass(classes) }}>
+
+    {% block content %}
+
+      <section class="events">
+
+        <div class="banner-inner">
+          <h2 class="events-header">Events</h2>
+          {{ content }}
+        </div>
+      </section>
+    {% endblock %}
+  </div>
+{% endblock paragraph %}

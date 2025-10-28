@@ -1,0 +1,102 @@
+<div class="col-sm-3">
+  <div class="events-card">
+    <div class="card h-100">
+      {% if fields.field_event_paragraph_image.content|render|striptags|trim is not empty %}
+        <div class="events-card_image-wrapper">
+          <div class="events-card__image">
+            {{ fields.field_event_paragraph_image.content }}
+          </div>
+          <div class="events-card-image-month">
+            {{ fields.field_date_3.content }}
+          </div>
+          <div class="events-card-image-day">
+
+            {% if fields.field_event_type.content|render|striptags|trim == "Multi day Event" %}
+              <div class="events-multi-day">
+                {{ fields.field_date_4.content }}
+                {{ fields.field_date_4.content.end_date }}
+              </div>
+            {% else %}
+              <div class="events-one-day">
+                {{ fields.field_date_4.content }}
+              </div>
+            {% endif %}
+
+          </div>
+        </div>
+      {% else %}
+        <div class="events-card_image-wrapper">
+          <div class="events-card__image">
+            <img src="/themes/custom/barrio_sub_theme/assets/images/event-paragraph-default.jpg" style="margin:0; alt="HCnet">
+          </div>
+          <div class="events-card-image-month">
+            {{ fields.field_date_3.content }}
+          </div>
+          <div class="events-card-image-day">
+
+            {% if fields.field_event_type.content|render|striptags|trim == "Multi day Event" %}
+              <div class="events-multi-day">
+                {{ fields.field_date_4.content }}
+                {{ fields.field_date_4.content.end_date }}
+              </div>
+            {% else %}
+              <div class="events-one-day">
+                {{ fields.field_date_4.content }}
+              </div>
+            {% endif %}
+
+          </div>
+        </div>
+      {% endif %}
+      <div class="card-title">
+        {{ fields.title.content }}
+      </div>
+
+      {% if fields.field_event_type.content|render|striptags|trim  == "Regular Event" %}
+      {% elseif fields.field_event_type.content|render|striptags|trim  == "Federal Holiday" %}
+        <p class="card-text">Federal Holiday</p>
+      {% elseif fields.field_event_type.content|render|striptags|trim  == "Non-Federal Holiday" %}
+        <p class="card-text">Holiday</p>
+      {% elseif fields.field_event_type.content|render|striptags|trim  == "All Day Event" %}
+        <p class="card-text">All day</p>
+      {% endif %}
+      <p class="card-text">{{ fields.field_location.content }}</p>
+      <div class="card-body">
+        {{ fields.field_event_paragraph_body.content }}
+      </div>
+      <div class="card-footer">
+
+          <div class="events-card__date">
+            {{ fields.field_event_date.content }}
+          </div>
+
+      </div>
+
+      <div class="card-footer-second">
+        {{ fields.view_node.content }}
+
+
+{#    TODO add the add to cal feature#}
+        {% if fields.field_event_type.content|render|striptags|trim == "Regular Event" %}
+          {# Display that Add to cal button#}
+          <div class="add-to-cal-button-event-paragraph">
+            {{ fields.field_date_5.content }}
+          </div>
+        {% elseif fields.field_event_type.content|render|striptags|trim == "Multi day Event" %}
+          {# Display that Add to cal button#}
+          <div class="add-to-cal-button-event-paragraph">
+            {{ fields.field_date_5.content }}
+          </div>
+        {% elseif fields.field_event_type.content|render|striptags|trim == "All Day Event" %}
+          <div class="add-to-cal-button-event-paragraph">
+            {{ fields.field_date_5.content }}
+          </div>
+        {% endif %}
+      </div>
+
+    </div> {# end card #}
+
+  </div> {# end event card #}
+
+</div>{# end col #}
+

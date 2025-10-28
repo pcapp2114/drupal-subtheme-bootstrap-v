@@ -1,0 +1,115 @@
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+] %}
+
+{% block content %}
+  <div{{ attributes.addClass(classes) }}>
+
+   <div class="clearfix"> {# start clearfix#}
+
+      <div class="popular-content-4-card-icons">
+
+        <div class="banner-node"> {# start banner node#}
+        <div class="row g-0"> {# start row#}
+
+
+          <h2 class="title-header">
+            {{ content.field_paragraph_title_header.0 }}
+          </h2>
+
+
+          {#Begin card 1 #}
+          <div class="col-sm-3">
+            <div class="card h-100">
+              <div class="popular-content">
+
+
+                <div class="image-wrapper">
+                  <div class="image">
+                    {{ content.field_paragraph_icon_1.0 }}
+                  </div>
+                </div>
+                <div class="body">
+                  <a href="{{ content.field_paragraph_link_1[0]['#url']|render }}">{{ content.field_paragraph_text_1.0 }}</a>
+                </div>
+
+
+              </div>
+            </div> {# end card #}
+          </div> {# end col #}
+
+          {#Begin card 2 #}
+          <div class="col-sm-3">
+            <div class="card h-100">
+              <div class="popular-content">
+
+
+                <div class="image-wrapper">
+                  <div class="image">
+                    {{ content.field_paragraph_icon_2.0 }}
+                  </div>
+                </div>
+                <div class="body">
+                  <a href="{{ content.field_paragraph_link_2[0]['#url']|render }}">{{ content.field_paragraph_text_2.0 }}</a>
+                </div>
+
+
+              </div>
+            </div> {# end card #}
+          </div> {# end col #}
+
+          {#Begin card 3 #}
+          <div class="col-sm-3">
+            <div class="card h-100">
+              <div class="popular-content">
+
+
+                <div class="image-wrapper">
+                  <div class="image">
+                    {{ content.field_paragraph_icon_3.0 }}
+                  </div>
+                </div>
+                <div class="body">
+                  <a href="{{ content.field_paragraph_link_3[0]['#url']|render }}">{{ content.field_paragraph_text_3.0 }}</a>
+                </div>
+
+
+              </div>
+            </div> {# end card #}
+          </div> {# end col #}
+
+          {#Begin card 4 #}
+          <div class="col-sm-3">
+            <div class="card h-100">
+              <div class="popular-content">
+
+                <div class="image-wrapper">
+                  <div class="image">
+                    {{ content.field_paragraph_icon_4.0 }}
+                  </div>
+                </div>
+                <div class="body">
+                  <a href="{{ content.field_paragraph_link_4[0]['#url']|render }}">{{ content.field_paragraph_text_4.0 }}</a>
+                </div>
+
+
+              </div>
+            </div> {# end card #}
+          </div> {# end col #}
+
+
+
+        </div>{# end row #}
+        </div>{# end banner node#}
+
+
+      </div> {# end popular-content-card #}
+
+    </div>{# end clearfix#}
+
+
+  </div> {# end attributes #}
+{% endblock content %}
